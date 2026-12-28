@@ -1,0 +1,80 @@
+{
+  "file": "01-maya-rao-professional.pdf",
+  "localTime": "2026-12-24T23:51:42+0530",
+  "environment": "Local production Next.js, Chromium, fresh Express process, 1 live upload, default model settings",
+  "httpStatus": 200,
+  "model": "gpt-6.1-terra",
+  "reasoning": "medium",
+  "fileBytes": 2108,
+  "textCharacters": 488,
+  "ocr": false,
+  "submitToResultDomMs": 6353.699999988079,
+  "submitToSecondAnimationFrameMs": 6359.399999976158,
+  "browserRequestMs": 6350.600000023842,
+  "expressMs": 6346.2876,
+  "stagesMs": {
+    "browserForm": 1.399999976158142,
+    "transportAndProxyResidual": 4.312400023842201,
+    "expressUploadAndChecks": 3.732600000000275,
+    "document": 416.8303999999998,
+    "openaiWithSdk": 5924.811299999999,
+    "validation": 0.1301000000003114,
+    "normalization": 0.08770000000004075,
+    "sendJson": 0.6954999999998108,
+    "browserResponseToDom": 1.699999988079071
+  },
+  "documentBreakdownMs": {
+    "imports": 309.60180005058646,
+    "stdin": 0.1154000055976212,
+    "pdfExtraction": 13.097899965941906,
+    "processAndIOMisc": 94.01529997787384
+  },
+  "openaiAttempts": [
+    {
+      "httpStatus": 200,
+      "requestToHeadersMs": 5910.9992,
+      "providerProcessingHeader": "4542"
+    }
+  ],
+  "usage": {
+    "input_tokens": 410,
+    "input_tokens_details": {
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_12h_tokens": 0,
+        "ttl_30m_tokens": 0
+      },
+      "cached_tokens": 0
+    },
+    "output_tokens": 270,
+    "output_tokens_details": {
+      "reasoning_tokens": 73
+    },
+    "total_tokens": 680
+  },
+  "skills": [
+    "Node.js",
+    "Express",
+    "React",
+    "Python",
+    "AWS"
+  ],
+  "notes": "Transport includes Next.js and local networking in both directions, estimated by subtraction. DOM time excludes page load and file selection. OpenAI includes network, SDK and response parsing. No burst test.",
+  "localOnlyWarmCheck": {
+    "description": "Same PDF bytes in memory, one warmup then 10 sequential extract_text calls in one Python process. No HTTP, provider requests or concurrent work.",
+    "medianMs": 2.719,
+    "readingsMs": [
+      2.948,
+      2.922,
+      3.12,
+      2.658,
+      2.719,
+      2.649,
+      2.699,
+      2.859,
+      2.63,
+      2.719
+    ]
+  },
+  "openaiSharePercent": 93.25
+}

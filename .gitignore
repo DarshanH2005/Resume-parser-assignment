@@ -1,0 +1,13 @@
+.env
+.env.*
+!.env.example
+node_modules/
+.next/
+.venv/
+.uv-cache/
+.npm-cache/
+.resume-local/
+__pycache__/
+.pytest_cache/
+
+.vercel

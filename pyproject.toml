@@ -1,0 +1,19 @@
+[project]
+name = "resume-document-parser"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "pypdf>=7.4.2,<8",
+    "pypdfium2>=4,<6",
+    "python-docx>=1.2,<2",
+]
+
+[dependency-groups]
+dev = ["pytest>=9,<10"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.uv]
+package = false
+cache-dir = ".uv-cache"

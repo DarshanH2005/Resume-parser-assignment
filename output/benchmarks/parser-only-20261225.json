@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-25T12:07:24+05:30",
+  "python": "3.13.12",
+  "os": "Windows",
+  "description": "Local parser only. PDF and DOCX alternating for 5 passes, file bytes already in RAM. Fresh interpreter via subprocess.run then 5 in-process calls each after 1 warmup. Times include no network, OpenAI, broker, browser or database. Compare potential startup costs, not production savings.",
+  "docx": "python-docx default document with paragraph Jamie Example and one one-cell table containing Built SQL dashboards.",
+  "samples": {
+    "01-maya-rao-professional.pdf": {
+      "bytes": 2108,
+      "fresh_ms": [
+        318.925,
+        325.153,
+        324.265,
+        314.646,
+        332.135
+      ],
+      "warm_ms": [
+        3.295,
+        3.095,
+        2.812,
+        2.763,
+        2.872
+      ],
+      "characters": 488,
+      "fresh_median_ms": 324.265,
+      "warm_median_ms": 2.872
+    },
+    "synthetic.docx": {
+      "bytes": 36725,
+      "fresh_ms": [
+        263.293,
+        261.038,
+        251.095,
+        265.929,
+        268.358
+      ],
+      "warm_ms": [
+        6.091,
+        5.964,
+        5.91,
+        6.036,
+        5.945
+      ],
+      "characters": 34,
+      "fresh_median_ms": 263.293,
+      "warm_median_ms": 5.964
+    }
+  }
+}

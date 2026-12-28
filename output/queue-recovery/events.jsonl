@@ -1,0 +1,45 @@
+{"ts": 1798179733576, "event": "accepted", "job": "6aea1ea5", "pdf": "01-maya-rao-professional.pdf", "http": 202}
+{"ts": 1798179734432, "event": "accepted", "job": "61cc4858", "pdf": "02-jordan-lee-independent-project.pdf", "http": 202}
+{"ts": 1798179735232, "event": "accepted", "job": "1aa3dc1a", "pdf": "03-samir-das-overlapping-experience.pdf", "http": 202}
+{"ts":1798179735407,"event":"before worker","rows":[{"job":"6aea1ea5","status":"queued","attempt":0,"text":false,"luna_json":false,"result":false,"published":true,"lease_seconds":null},{"job":"61cc4858","status":"queued","attempt":0,"text":false,"luna_json":false,"result":false,"published":true,"lease_seconds":null},{"job":"1aa3dc1a","status":"queued","attempt":0,"text":false,"luna_json":false,"result":false,"published":true,"lease_seconds":null}]}
+{"ts":1798179735411,"event":"worker start","phase":"before","pid":28400}
+{"ts":1798179735990,"event":"delivery","phase":"before","job":"6aea1ea5"}
+{"ts":1798179736017,"event":"claim","phase":"before","job":"6aea1ea5","attempt":1,"text":false,"luna_json":false}
+{"ts":1798179736454,"event":"saveText","phase":"before","job":"6aea1ea5"}
+{"ts":1798179736464,"event":"OpenAI request","phase":"before","job":"6aea1ea5","method":"POST"}
+{"ts":1798179739519,"event":"OpenAI response","phase":"before","job":"6aea1ea5","http":200,"requestId":"8d5a609adb0a"}
+{"ts":1798179739526,"event":"saveStructured","phase":"before","job":"6aea1ea5"}
+{"ts":1798179739528,"event":"ready","phase":"before","job":"6aea1ea5"}
+{"ts":1798179739528,"event":"handler finished","phase":"before","job":"6aea1ea5","action":"ack"}
+{"ts":1798179739531,"event":"broker receive completed","phase":"before","job":"6aea1ea5","ok":true}
+{"ts":1798179739533,"event":"delivery","phase":"before","job":"61cc4858"}
+{"ts":1798179739535,"event":"claim","phase":"before","job":"61cc4858","attempt":1,"text":false,"luna_json":false}
+{"ts":1798179739893,"event":"saveText","phase":"before","job":"61cc4858"}
+{"ts":1798179739895,"event":"OpenAI request","phase":"before","job":"61cc4858","method":"POST"}
+{"ts":1798179741050,"event":"OpenAI response","phase":"before","job":"61cc4858","http":200,"requestId":"5aff60af1eb2"}
+{"ts":1798179741053,"event":"saveStructured","phase":"before","job":"61cc4858"}
+{"ts":1798179741093,"event":"worker stopped","pid":28400}
+{"ts":1798179741094,"event":"immediately after kill","rows":[{"job":"6aea1ea5","status":"ready","attempt":1,"text":false,"luna_json":false,"result":true,"published":true,"lease_seconds":null},{"job":"61cc4858","status":"processing","attempt":1,"text":true,"luna_json":true,"result":false,"published":true,"lease_seconds":"90.0"},{"job":"1aa3dc1a","status":"queued","attempt":0,"text":false,"luna_json":false,"result":false,"published":true,"lease_seconds":null}]}
+{"ts":1798179747100,"event":"still offline","rows":[{"job":"6aea1ea5","status":"ready","attempt":1,"text":false,"luna_json":false,"result":true,"published":true,"lease_seconds":null},{"job":"61cc4858","status":"processing","attempt":1,"text":true,"luna_json":true,"result":false,"published":true,"lease_seconds":"84.0"},{"job":"1aa3dc1a","status":"queued","attempt":0,"text":false,"luna_json":false,"result":false,"published":true,"lease_seconds":null}]}
+{"ts":1798179747164,"event":"worker start","phase":"after","pid":13764}
+{"ts":1798179747666,"event":"delivery","phase":"after","job":"1aa3dc1a"}
+{"ts":1798179747693,"event":"claim","phase":"after","job":"1aa3dc1a","attempt":1,"text":false,"luna_json":false}
+{"ts":1798179748081,"event":"saveText","phase":"after","job":"1aa3dc1a"}
+{"ts":1798179748092,"event":"OpenAI request","phase":"after","job":"1aa3dc1a","method":"POST"}
+{"ts":1798179748170,"event":"progress","rows":[{"job":"6aea1ea5","status":"ready","attempt":1,"text":false,"luna_json":false,"result":true,"published":true,"lease_seconds":null},{"job":"61cc4858","status":"processing","attempt":1,"text":true,"luna_json":true,"result":false,"published":true,"lease_seconds":"82.9"},{"job":"1aa3dc1a","status":"processing","attempt":1,"text":true,"luna_json":false,"result":false,"published":true,"lease_seconds":"89.9"}]}
+{"ts":1798179751312,"event":"OpenAI response","phase":"after","job":"1aa3dc1a","http":200,"requestId":"d9fd1aab54de"}
+{"ts":1798179751324,"event":"saveStructured","phase":"after","job":"1aa3dc1a"}
+{"ts":1798179751326,"event":"ready","phase":"after","job":"1aa3dc1a"}
+{"ts":1798179751326,"event":"handler finished","phase":"after","job":"1aa3dc1a","action":"ack"}
+{"ts":1798179751329,"event":"broker receive completed","phase":"after","job":"1aa3dc1a","ok":true}
+{"ts":1798179752221,"event":"progress","rows":[{"job":"6aea1ea5","status":"ready","attempt":1,"text":false,"luna_json":false,"result":true,"published":true,"lease_seconds":null},{"job":"61cc4858","status":"processing","attempt":1,"text":true,"luna_json":true,"result":false,"published":true,"lease_seconds":"78.8"},{"job":"1aa3dc1a","status":"ready","attempt":1,"text":false,"luna_json":false,"result":true,"published":true,"lease_seconds":null}]}
+{"ts":1798179773424,"event":"progress","rows":[{"job":"6aea1ea5","status":"ready","attempt":1,"text":false,"luna_json":false,"result":true,"published":true,"lease_seconds":null},{"job":"61cc4858","status":"processing","attempt":1,"text":true,"luna_json":true,"result":false,"published":true,"lease_seconds":"57.6"},{"job":"1aa3dc1a","status":"ready","attempt":1,"text":false,"luna_json":false,"result":true,"published":true,"lease_seconds":null}]}
+{"ts":1798179798669,"event":"progress","rows":[{"job":"6aea1ea5","status":"ready","attempt":1,"text":false,"luna_json":false,"result":true,"published":true,"lease_seconds":null},{"job":"61cc4858","status":"processing","attempt":1,"text":true,"luna_json":true,"result":false,"published":true,"lease_seconds":"32.4"},{"job":"1aa3dc1a","status":"ready","attempt":1,"text":false,"luna_json":false,"result":true,"published":true,"lease_seconds":null}]}
+{"ts":1798179823919,"event":"progress","rows":[{"job":"6aea1ea5","status":"ready","attempt":1,"text":false,"luna_json":false,"result":true,"published":true,"lease_seconds":null},{"job":"61cc4858","status":"processing","attempt":1,"text":true,"luna_json":true,"result":false,"published":true,"lease_seconds":"7.1"},{"job":"1aa3dc1a","status":"ready","attempt":1,"text":false,"luna_json":false,"result":true,"published":true,"lease_seconds":null}]}
+{"ts":1798179831748,"event":"delivery","phase":"after","job":"61cc4858"}
+{"ts":1798179831750,"event":"claim","phase":"after","job":"61cc4858","attempt":2,"text":true,"luna_json":true}
+{"ts":1798179831752,"event":"ready","phase":"after","job":"61cc4858"}
+{"ts":1798179831752,"event":"handler finished","phase":"after","job":"61cc4858","action":"ack"}
+{"ts":1798179831753,"event":"broker receive completed","phase":"after","job":"61cc4858","ok":true}
+{"ts":1798179831982,"event":"progress","rows":[{"job":"6aea1ea5","status":"ready","attempt":1,"text":false,"luna_json":false,"result":true,"published":true,"lease_seconds":null},{"job":"61cc4858","status":"ready","attempt":2,"text":false,"luna_json":false,"result":true,"published":true,"lease_seconds":null},{"job":"1aa3dc1a","status":"ready","attempt":1,"text":false,"luna_json":false,"result":true,"published":true,"lease_seconds":null}]}
+{"ts":1798179833489,"event":"all ready","rows":[{"job":"6aea1ea5","status":"ready","attempt":1,"text":false,"luna_json":false,"result":true,"published":true,"lease_seconds":null},{"job":"61cc4858","status":"ready","attempt":2,"text":false,"luna_json":false,"result":true,"published":true,"lease_seconds":null},{"job":"1aa3dc1a","status":"ready","attempt":1,"text":false,"luna_json":false,"result":true,"published":true,"lease_seconds":null}]}

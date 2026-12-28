@@ -1,0 +1,6 @@
+{"elapsedMs":15,"renewed":true}
+{"elapsedMs":10022,"renewed":true}
+{"elapsedMs":20032,"renewed":true}
+{"elapsedMs":30043,"renewed":true}
+{"elapsedMs":32015,"competingDelivery":{"action":"retry","delaySeconds":29}}
+{"elapsedMs":34019,"status":"ready","renewals":4,"simulatedModelCalls":1}

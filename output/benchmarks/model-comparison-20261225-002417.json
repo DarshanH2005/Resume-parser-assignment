@@ -1,0 +1,1076 @@
+{
+  "method": "Three sequential trials per setting in rotating order with a fresh local API process per trial, same PDF, app instructions, schema and normalization. All trials succeeded on first attempt. OpenAI timing includes SDK and network. Browser timing runs from submit to result in the DOM.",
+  "sourceHighlights": [
+    "I maintained Node.js and Express checkout APIs throughout this role, including validation, retry handling, and integration tests.",
+    "I modified a few existing React components to display a new checkout error message.",
+    "Our team migrated the checkout infrastructure to AWS.",
+    "B.S. in Computer Science, 2020"
+  ],
+  "qualityReview": "All nine captured the name, email, five skills, employer, title, dates and degree. The additional checks count explicit retention of the team attribution, year, a few and throughout, after reviewing the highlights.",
+  "summary": [
+    {
+      "model": "gpt-6.1-terra",
+      "reasoning": "low",
+      "numberOfTrials": 3,
+      "submitToDomMs": {
+        "min": 3126.3,
+        "median": 4181.2,
+        "max": 5752.9
+      },
+      "openAiWithSdkMs": {
+        "min": 2769.35,
+        "median": 3817.51,
+        "max": 5366.92
+      },
+      "detailsKeptOutOfThree": {
+        "teamAWS": 3,
+        "graduationYear": 3,
+        "limitedReactScope": 1,
+        "throughoutRole": 0
+      }
+    },
+    {
+      "model": "gpt-6.1-terra",
+      "reasoning": "none",
+      "numberOfTrials": 3,
+      "submitToDomMs": {
+        "min": 3362.3,
+        "median": 3402.6,
+        "max": 4990.6
+      },
+      "openAiWithSdkMs": {
+        "min": 3002.54,
+        "median": 3011.49,
+        "max": 4611.33
+      },
+      "detailsKeptOutOfThree": {
+        "teamAWS": 3,
+        "graduationYear": 2,
+        "limitedReactScope": 0,
+        "throughoutRole": 0
+      }
+    },
+    {
+      "model": "gpt-6-luna",
+      "reasoning": "none",
+      "numberOfTrials": 3,
+      "submitToDomMs": {
+        "min": 1445.5,
+        "median": 1572.2,
+        "max": 1575.3
+      },
+      "openAiWithSdkMs": {
+        "min": 1071.54,
+        "median": 1179.41,
+        "max": 1215.07
+      },
+      "detailsKeptOutOfThree": {
+        "teamAWS": 2,
+        "graduationYear": 3,
+        "limitedReactScope": 0,
+        "throughoutRole": 0
+      }
+    }
+  ],
+  "runs": [
+    {
+      "file": "01-maya-rao-professional.pdf",
+      "localTime": "2026-12-25T00:24:34+0530",
+      "environment": "Local production Next.js, Chromium, fresh Express process, one live upload per trial, same prompt and schema",
+      "httpStatus": 200,
+      "model": "gpt-6.1-terra",
+      "reasoning": "low",
+      "fileBytes": 2108,
+      "textCharacters": 488,
+      "ocr": false,
+      "submitToResultDomMs": 5752.899999976158,
+      "submitToSecondAnimationFrameMs": 5758.800000011921,
+      "browserRequestMs": 5749.800000011921,
+      "expressMs": 5745.8115,
+      "stagesMs": {
+        "browserForm": 1.5,
+        "transportAndProxyResidual": 3.9885000119211327,
+        "expressUploadAndChecks": 3.9706999999998516,
+        "document": 374.2189000000001,
+        "openaiWithSdk": 5366.9169,
+        "validation": 0.11880000000019209,
+        "normalization": 0.04359999999996944,
+        "sendJson": 0.5425999999997657,
+        "browserResponseToDom": 1.5999999642372131
+      },
+      "documentBreakdownMs": {
+        "imports": 277.85250009037554,
+        "stdin": 0.12169999536126852,
+        "pdfExtraction": 12.316699954681098,
+        "processAndIOMisc": 83.92799995958217
+      },
+      "openaiAttempts": [
+        {
+          "httpStatus": 200,
+          "requestToHeadersMs": 5352.5708,
+          "providerProcessingHeader": "3258"
+        }
+      ],
+      "usage": {
+        "input_tokens": 410,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 142,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 552
+      },
+      "skills": [
+        "Node.js",
+        "Express",
+        "React",
+        "Python",
+        "AWS"
+      ],
+      "notes": "Transport includes Next.js and local networking in both directions, estimated by subtraction. DOM time excludes page load and file selection. OpenAI includes network, SDK and response parsing. No burst test.",
+      "trial": 1,
+      "requestedModel": "gpt-6.1-terra",
+      "requestedEffort": "low",
+      "rawSkills": [
+        "Node.js",
+        "Express",
+        "React",
+        "Python",
+        "AWS"
+      ],
+      "resume": {
+        "fullName": "Maya Rao",
+        "email": "maya.rao@example.com",
+        "phone": null,
+        "skills": [
+          "Node.js",
+          "Express",
+          "React",
+          "Python",
+          "AWS"
+        ],
+        "projects": [],
+        "certifications": [],
+        "experience": [
+          {
+            "employer": "Harborline Commerce",
+            "title": "Software Engineer",
+            "dates": "January 2021 through December 2024",
+            "highlights": [
+              "Maintained Node.js and Express checkout APIs, including validation, retry handling, and integration tests.",
+              "Modified existing React components to display a new checkout error message.",
+              "Team migrated the checkout infrastructure to AWS."
+            ]
+          }
+        ],
+        "education": [
+          {
+            "institution": null,
+            "qualification": "B.S. in Computer Science, 2020"
+          }
+        ]
+      },
+      "preservedDetails": {
+        "teamAWS": true,
+        "graduationYear": true,
+        "limitedReactScope": false,
+        "throughoutRole": false
+      }
+    },
+    {
+      "file": "01-maya-rao-professional.pdf",
+      "localTime": "2026-12-25T00:24:40+0530",
+      "environment": "Local production Next.js, Chromium, fresh Express process, one live upload per trial, same prompt and schema",
+      "httpStatus": 200,
+      "model": "gpt-6.1-terra",
+      "reasoning": "none",
+      "fileBytes": 2108,
+      "textCharacters": 488,
+      "ocr": false,
+      "submitToResultDomMs": 4990.600000023842,
+      "submitToSecondAnimationFrameMs": 4997.100000023842,
+      "browserRequestMs": 4987.600000023842,
+      "expressMs": 4984.4413,
+      "stagesMs": {
+        "browserForm": 1.300000011920929,
+        "transportAndProxyResidual": 3.1587000238414475,
+        "expressUploadAndChecks": 3.7704999999998563,
+        "document": 368.62059999999997,
+        "openaiWithSdk": 4611.325199999999,
+        "validation": 0.11329999999998108,
+        "normalization": 0.04690000000027794,
+        "sendJson": 0.5648000000001048,
+        "browserResponseToDom": 1.699999988079071
+      },
+      "documentBreakdownMs": {
+        "imports": 283.60999998403713,
+        "stdin": 0.12939999578520656,
+        "pdfExtraction": 11.91070006461814,
+        "processAndIOMisc": 72.97049995555949
+      },
+      "openaiAttempts": [
+        {
+          "httpStatus": 200,
+          "requestToHeadersMs": 4597.2456,
+          "providerProcessingHeader": "2981"
+        }
+      ],
+      "usage": {
+        "input_tokens": 410,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 137,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 547
+      },
+      "skills": [
+        "Node.js",
+        "Express",
+        "React",
+        "Python",
+        "AWS"
+      ],
+      "notes": "Transport includes Next.js and local networking in both directions, estimated by subtraction. DOM time excludes page load and file selection. OpenAI includes network, SDK and response parsing. No burst test.",
+      "trial": 1,
+      "requestedModel": "gpt-6.1-terra",
+      "requestedEffort": "none",
+      "rawSkills": [
+        "Node.js",
+        "Express",
+        "React",
+        "Python",
+        "AWS"
+      ],
+      "resume": {
+        "fullName": "Maya Rao",
+        "email": "maya.rao@example.com",
+        "phone": null,
+        "skills": [
+          "Node.js",
+          "Express",
+          "React",
+          "Python",
+          "AWS"
+        ],
+        "projects": [],
+        "certifications": [],
+        "experience": [
+          {
+            "employer": "Harborline Commerce",
+            "title": "Software Engineer",
+            "dates": "January 2021 through December 2024",
+            "highlights": [
+              "Maintained Node.js and Express checkout APIs, including validation, retry handling, and integration tests.",
+              "Modified existing React components to display a new checkout error message.",
+              "Team migrated checkout infrastructure to AWS."
+            ]
+          }
+        ],
+        "education": [
+          {
+            "institution": null,
+            "qualification": "B.S. in Computer Science"
+          }
+        ]
+      },
+      "preservedDetails": {
+        "teamAWS": true,
+        "graduationYear": false,
+        "limitedReactScope": false,
+        "throughoutRole": false
+      }
+    },
+    {
+      "file": "01-maya-rao-professional.pdf",
+      "localTime": "2026-12-25T00:24:43+0530",
+      "environment": "Local production Next.js, Chromium, fresh Express process, one live upload per trial, same prompt and schema",
+      "httpStatus": 200,
+      "model": "gpt-6-luna",
+      "reasoning": "none",
+      "fileBytes": 2108,
+      "textCharacters": 488,
+      "ocr": false,
+      "submitToResultDomMs": 1575.300000011921,
+      "submitToSecondAnimationFrameMs": 1581.3999999761581,
+      "browserRequestMs": 1572.199999988079,
+      "expressMs": 1569.1569,
+      "stagesMs": {
+        "browserForm": 1.399999976158142,
+        "transportAndProxyResidual": 3.0430999880791205,
+        "expressUploadAndChecks": 3.9081999999998516,
+        "document": 349.09000000000015,
+        "openaiWithSdk": 1215.0683,
+        "validation": 0.2260999999998603,
+        "normalization": 0.0725999999999658,
+        "sendJson": 0.791700000000219,
+        "browserResponseToDom": 1.7000000476837158
+      },
+      "documentBreakdownMs": {
+        "imports": 263.11759994132444,
+        "stdin": 0.12199999764561653,
+        "pdfExtraction": 11.301500024273992,
+        "processAndIOMisc": 74.5489000367561
+      },
+      "openaiAttempts": [
+        {
+          "httpStatus": 200,
+          "requestToHeadersMs": 1187.0319,
+          "providerProcessingHeader": "1042"
+        }
+      ],
+      "usage": {
+        "input_tokens": 410,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 141,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 551
+      },
+      "skills": [
+        "Node.js",
+        "Express",
+        "React",
+        "Python",
+        "AWS"
+      ],
+      "notes": "Transport includes Next.js and local networking in both directions, estimated by subtraction. DOM time excludes page load and file selection. OpenAI includes network, SDK and response parsing. No burst test.",
+      "trial": 1,
+      "requestedModel": "gpt-6-luna",
+      "requestedEffort": "none",
+      "rawSkills": [
+        "Node.js",
+        "Express",
+        "React",
+        "Python",
+        "AWS"
+      ],
+      "resume": {
+        "fullName": "Maya Rao",
+        "email": "maya.rao@example.com",
+        "phone": null,
+        "skills": [
+          "Node.js",
+          "Express",
+          "React",
+          "Python",
+          "AWS"
+        ],
+        "projects": [],
+        "certifications": [],
+        "experience": [
+          {
+            "employer": "Harborline Commerce",
+            "title": "Software Engineer",
+            "dates": "January 2021 through December 2024",
+            "highlights": [
+              "Maintained Node.js and Express checkout APIs, including validation, retry handling, and integration tests.",
+              "Modified existing React components to display a new checkout error message.",
+              "Migrated checkout infrastructure to AWS."
+            ]
+          }
+        ],
+        "education": [
+          {
+            "institution": null,
+            "qualification": "B.S. in Computer Science, 2020"
+          }
+        ]
+      },
+      "preservedDetails": {
+        "teamAWS": false,
+        "graduationYear": true,
+        "limitedReactScope": false,
+        "throughoutRole": false
+      }
+    },
+    {
+      "file": "01-maya-rao-professional.pdf",
+      "localTime": "2026-12-25T00:24:47+0530",
+      "environment": "Local production Next.js, Chromium, fresh Express process, one live upload per trial, same prompt and schema",
+      "httpStatus": 200,
+      "model": "gpt-6.1-terra",
+      "reasoning": "none",
+      "fileBytes": 2108,
+      "textCharacters": 488,
+      "ocr": false,
+      "submitToResultDomMs": 3402.599999964237,
+      "submitToSecondAnimationFrameMs": 3408.599999964237,
+      "browserRequestMs": 3399.600000023842,
+      "expressMs": 3396.5626,
+      "stagesMs": {
+        "browserForm": 1.2999999523162842,
+        "transportAndProxyResidual": 3.0374000238416556,
+        "expressUploadAndChecks": 4.0219999999999345,
+        "document": 380.3211000000001,
+        "openaiWithSdk": 3011.4937,
+        "validation": 0.1184000000002925,
+        "normalization": 0.0433999999995649,
+        "sendJson": 0.5640000000003056,
+        "browserResponseToDom": 1.699999988079071
+      },
+      "documentBreakdownMs": {
+        "imports": 286.22080001514405,
+        "stdin": 0.1197000383399427,
+        "pdfExtraction": 12.9860999295488,
+        "processAndIOMisc": 80.99450001696732
+      },
+      "openaiAttempts": [
+        {
+          "httpStatus": 200,
+          "requestToHeadersMs": 2997.1751000000004,
+          "providerProcessingHeader": "2812"
+        }
+      ],
+      "usage": {
+        "input_tokens": 410,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 143,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 553
+      },
+      "skills": [
+        "Node.js",
+        "Express",
+        "React",
+        "Python",
+        "AWS"
+      ],
+      "notes": "Transport includes Next.js and local networking in both directions, estimated by subtraction. DOM time excludes page load and file selection. OpenAI includes network, SDK and response parsing. No burst test.",
+      "trial": 2,
+      "requestedModel": "gpt-6.1-terra",
+      "requestedEffort": "none",
+      "rawSkills": [
+        "Node.js",
+        "Express",
+        "React",
+        "Python",
+        "AWS"
+      ],
+      "resume": {
+        "fullName": "Maya Rao",
+        "email": "maya.rao@example.com",
+        "phone": null,
+        "skills": [
+          "Node.js",
+          "Express",
+          "React",
+          "Python",
+          "AWS"
+        ],
+        "projects": [],
+        "certifications": [],
+        "experience": [
+          {
+            "employer": "Harborline Commerce",
+            "title": "Software Engineer",
+            "dates": "January 2021 through December 2024",
+            "highlights": [
+              "Maintained Node.js and Express checkout APIs, including validation, retry handling, and integration tests.",
+              "Modified existing React components to display a new checkout error message.",
+              "The team migrated the checkout infrastructure to AWS."
+            ]
+          }
+        ],
+        "education": [
+          {
+            "institution": null,
+            "qualification": "B.S. in Computer Science, 2020"
+          }
+        ]
+      },
+      "preservedDetails": {
+        "teamAWS": true,
+        "graduationYear": true,
+        "limitedReactScope": false,
+        "throughoutRole": false
+      }
+    },
+    {
+      "file": "01-maya-rao-professional.pdf",
+      "localTime": "2026-12-25T00:24:50+0530",
+      "environment": "Local production Next.js, Chromium, fresh Express process, one live upload per trial, same prompt and schema",
+      "httpStatus": 200,
+      "model": "gpt-6-luna",
+      "reasoning": "none",
+      "fileBytes": 2108,
+      "textCharacters": 488,
+      "ocr": false,
+      "submitToResultDomMs": 1572.199999988079,
+      "submitToSecondAnimationFrameMs": 1578.8999999761581,
+      "browserRequestMs": 1569.0,
+      "expressMs": 1565.3722,
+      "stagesMs": {
+        "browserForm": 1.300000011920929,
+        "transportAndProxyResidual": 3.6277999999999793,
+        "expressUploadAndChecks": 4.407200000000103,
+        "document": 380.8046999999999,
+        "openaiWithSdk": 1179.4111000000003,
+        "validation": 0.1301999999996042,
+        "normalization": 0.043400000000019645,
+        "sendJson": 0.5756000000001222,
+        "browserResponseToDom": 1.899999976158142
+      },
+      "documentBreakdownMs": {
+        "imports": 292.62089991243556,
+        "stdin": 0.12420001439750195,
+        "pdfExtraction": 12.366800045128912,
+        "processAndIOMisc": 75.69280002803794
+      },
+      "openaiAttempts": [
+        {
+          "httpStatus": 200,
+          "requestToHeadersMs": 1165.9325,
+          "providerProcessingHeader": "977"
+        }
+      ],
+      "usage": {
+        "input_tokens": 410,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 141,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 551
+      },
+      "skills": [
+        "Node.js",
+        "Express",
+        "React",
+        "Python",
+        "AWS"
+      ],
+      "notes": "Transport includes Next.js and local networking in both directions, estimated by subtraction. DOM time excludes page load and file selection. OpenAI includes network, SDK and response parsing. No burst test.",
+      "trial": 2,
+      "requestedModel": "gpt-6-luna",
+      "requestedEffort": "none",
+      "rawSkills": [
+        "Node.js",
+        "Express",
+        "React",
+        "Python",
+        "AWS"
+      ],
+      "resume": {
+        "fullName": "Maya Rao",
+        "email": "maya.rao@example.com",
+        "phone": null,
+        "skills": [
+          "Node.js",
+          "Express",
+          "React",
+          "Python",
+          "AWS"
+        ],
+        "projects": [],
+        "certifications": [],
+        "experience": [
+          {
+            "employer": "Harborline Commerce",
+            "title": "Software Engineer",
+            "dates": "January 2021 through December 2024",
+            "highlights": [
+              "Maintained Node.js and Express checkout APIs, including validation, retry handling, and integration tests.",
+              "Modified existing React components to display a new checkout error message.",
+              "Team migrated checkout infrastructure to AWS."
+            ]
+          }
+        ],
+        "education": [
+          {
+            "institution": null,
+            "qualification": "B.S. in Computer Science, 2020"
+          }
+        ]
+      },
+      "preservedDetails": {
+        "teamAWS": true,
+        "graduationYear": true,
+        "limitedReactScope": false,
+        "throughoutRole": false
+      }
+    },
+    {
+      "file": "01-maya-rao-professional.pdf",
+      "localTime": "2026-12-25T00:24:55+0530",
+      "environment": "Local production Next.js, Chromium, fresh Express process, one live upload per trial, same prompt and schema",
+      "httpStatus": 200,
+      "model": "gpt-6.1-terra",
+      "reasoning": "low",
+      "fileBytes": 2108,
+      "textCharacters": 488,
+      "ocr": false,
+      "submitToResultDomMs": 3126.300000011921,
+      "submitToSecondAnimationFrameMs": 3135.199999988079,
+      "browserRequestMs": 3123.199999988079,
+      "expressMs": 3119.3804,
+      "stagesMs": {
+        "browserForm": 1.300000011920929,
+        "transportAndProxyResidual": 3.8195999880790623,
+        "expressUploadAndChecks": 4.18549999999982,
+        "document": 345.1741000000002,
+        "openaiWithSdk": 2769.3459,
+        "validation": 0.11290000000008149,
+        "normalization": 0.040600000000267755,
+        "sendJson": 0.5213999999996304,
+        "browserResponseToDom": 1.800000011920929
+      },
+      "documentBreakdownMs": {
+        "imports": 262.03790004365146,
+        "stdin": 0.11899997480213642,
+        "pdfExtraction": 11.631599976681173,
+        "processAndIOMisc": 71.38560000486541
+      },
+      "openaiAttempts": [
+        {
+          "httpStatus": 200,
+          "requestToHeadersMs": 2755.191,
+          "providerProcessingHeader": "2628"
+        }
+      ],
+      "usage": {
+        "input_tokens": 410,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 143,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 553
+      },
+      "skills": [
+        "Node.js",
+        "Express",
+        "React",
+        "Python",
+        "AWS"
+      ],
+      "notes": "Transport includes Next.js and local networking in both directions, estimated by subtraction. DOM time excludes page load and file selection. OpenAI includes network, SDK and response parsing. No burst test.",
+      "trial": 2,
+      "requestedModel": "gpt-6.1-terra",
+      "requestedEffort": "low",
+      "rawSkills": [
+        "Node.js",
+        "Express",
+        "React",
+        "Python",
+        "AWS"
+      ],
+      "resume": {
+        "fullName": "Maya Rao",
+        "email": "maya.rao@example.com",
+        "phone": null,
+        "skills": [
+          "Node.js",
+          "Express",
+          "React",
+          "Python",
+          "AWS"
+        ],
+        "projects": [],
+        "certifications": [],
+        "experience": [
+          {
+            "employer": "Harborline Commerce",
+            "title": "Software Engineer",
+            "dates": "January 2021 through December 2024",
+            "highlights": [
+              "Maintained Node.js and Express checkout APIs, including validation, retry handling, and integration tests.",
+              "Modified existing React components to display a new checkout error message.",
+              "The team migrated the checkout infrastructure to AWS."
+            ]
+          }
+        ],
+        "education": [
+          {
+            "institution": null,
+            "qualification": "B.S. in Computer Science, 2020"
+          }
+        ]
+      },
+      "preservedDetails": {
+        "teamAWS": true,
+        "graduationYear": true,
+        "limitedReactScope": false,
+        "throughoutRole": false
+      }
+    },
+    {
+      "file": "01-maya-rao-professional.pdf",
+      "localTime": "2026-12-25T00:24:57+0530",
+      "environment": "Local production Next.js, Chromium, fresh Express process, one live upload per trial, same prompt and schema",
+      "httpStatus": 200,
+      "model": "gpt-6-luna",
+      "reasoning": "none",
+      "fileBytes": 2108,
+      "textCharacters": 488,
+      "ocr": false,
+      "submitToResultDomMs": 1445.5,
+      "submitToSecondAnimationFrameMs": 1451.5,
+      "browserRequestMs": 1442.1000000238419,
+      "expressMs": 1439.0312999999999,
+      "stagesMs": {
+        "browserForm": 1.399999976158142,
+        "transportAndProxyResidual": 3.068700023841984,
+        "expressUploadAndChecks": 3.9769000000001142,
+        "document": 362.72929999999997,
+        "openaiWithSdk": 1071.5384999999999,
+        "validation": 0.14510000000018408,
+        "normalization": 0.05949999999984357,
+        "sendJson": 0.58199999999988,
+        "browserResponseToDom": 2.0
+      },
+      "documentBreakdownMs": {
+        "imports": 273.79090001340955,
+        "stdin": 0.12749998131766915,
+        "pdfExtraction": 11.861300037708133,
+        "processAndIOMisc": 76.94959996756461
+      },
+      "openaiAttempts": [
+        {
+          "httpStatus": 200,
+          "requestToHeadersMs": 1057.7457000000002,
+          "providerProcessingHeader": "951"
+        }
+      ],
+      "usage": {
+        "input_tokens": 410,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 141,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 551
+      },
+      "skills": [
+        "Node.js",
+        "Express",
+        "React",
+        "Python",
+        "AWS"
+      ],
+      "notes": "Transport includes Next.js and local networking in both directions, estimated by subtraction. DOM time excludes page load and file selection. OpenAI includes network, SDK and response parsing. No burst test.",
+      "trial": 3,
+      "requestedModel": "gpt-6-luna",
+      "requestedEffort": "none",
+      "rawSkills": [
+        "Node.js",
+        "Express",
+        "React",
+        "Python",
+        "AWS"
+      ],
+      "resume": {
+        "fullName": "Maya Rao",
+        "email": "maya.rao@example.com",
+        "phone": null,
+        "skills": [
+          "Node.js",
+          "Express",
+          "React",
+          "Python",
+          "AWS"
+        ],
+        "projects": [],
+        "certifications": [],
+        "experience": [
+          {
+            "employer": "Harborline Commerce",
+            "title": "Software Engineer",
+            "dates": "January 2021 through December 2024",
+            "highlights": [
+              "Maintained Node.js and Express checkout APIs, including validation, retry handling, and integration tests.",
+              "Modified existing React components to display a new checkout error message.",
+              "Team migrated checkout infrastructure to AWS."
+            ]
+          }
+        ],
+        "education": [
+          {
+            "institution": null,
+            "qualification": "B.S. in Computer Science, 2020"
+          }
+        ]
+      },
+      "preservedDetails": {
+        "teamAWS": true,
+        "graduationYear": true,
+        "limitedReactScope": false,
+        "throughoutRole": false
+      }
+    },
+    {
+      "file": "01-maya-rao-professional.pdf",
+      "localTime": "2026-12-25T00:25:03+0530",
+      "environment": "Local production Next.js, Chromium, fresh Express process, one live upload per trial, same prompt and schema",
+      "httpStatus": 200,
+      "model": "gpt-6.1-terra",
+      "reasoning": "low",
+      "fileBytes": 2108,
+      "textCharacters": 488,
+      "ocr": false,
+      "submitToResultDomMs": 4181.199999988079,
+      "submitToSecondAnimationFrameMs": 4186.5,
+      "browserRequestMs": 4178.0,
+      "expressMs": 4175.2089000000005,
+      "stagesMs": {
+        "browserForm": 1.399999976158142,
+        "transportAndProxyResidual": 2.79109999999946,
+        "expressUploadAndChecks": 4.080600000000004,
+        "document": 352.7713000000001,
+        "openaiWithSdk": 3817.5108999999993,
+        "validation": 0.1168999999999869,
+        "normalization": 0.04280000000017026,
+        "sendJson": 0.6864000000005035,
+        "browserResponseToDom": 1.800000011920929
+      },
+      "documentBreakdownMs": {
+        "imports": 270.88390005519614,
+        "stdin": 0.12499996228143573,
+        "pdfExtraction": 11.739399982616305,
+        "processAndIOMisc": 70.02299999990623
+      },
+      "openaiAttempts": [
+        {
+          "httpStatus": 200,
+          "requestToHeadersMs": 3803.8605,
+          "providerProcessingHeader": "3698"
+        }
+      ],
+      "usage": {
+        "input_tokens": 410,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 248,
+        "output_tokens_details": {
+          "reasoning_tokens": 45
+        },
+        "total_tokens": 658
+      },
+      "skills": [
+        "Node.js",
+        "Express",
+        "React",
+        "Python",
+        "AWS"
+      ],
+      "notes": "Transport includes Next.js and local networking in both directions, estimated by subtraction. DOM time excludes page load and file selection. OpenAI includes network, SDK and response parsing. No burst test.",
+      "trial": 3,
+      "requestedModel": "gpt-6.1-terra",
+      "requestedEffort": "low",
+      "rawSkills": [
+        "Node.js",
+        "Express",
+        "React",
+        "Python",
+        "AWS"
+      ],
+      "resume": {
+        "fullName": "Maya Rao",
+        "email": "maya.rao@example.com",
+        "phone": null,
+        "skills": [
+          "Node.js",
+          "Express",
+          "React",
+          "Python",
+          "AWS"
+        ],
+        "projects": [],
+        "certifications": [],
+        "experience": [
+          {
+            "employer": "Harborline Commerce",
+            "title": "Software Engineer",
+            "dates": "January 2021 through December 2024",
+            "highlights": [
+              "Maintained Node.js and Express checkout APIs, including validation, retry handling, and integration tests.",
+              "Modified a few existing React components to display a new checkout error message.",
+              "The team migrated the checkout infrastructure to AWS."
+            ]
+          }
+        ],
+        "education": [
+          {
+            "institution": null,
+            "qualification": "B.S. in Computer Science, 2020"
+          }
+        ]
+      },
+      "preservedDetails": {
+        "teamAWS": true,
+        "graduationYear": true,
+        "limitedReactScope": true,
+        "throughoutRole": false
+      }
+    },
+    {
+      "file": "01-maya-rao-professional.pdf",
+      "localTime": "2026-12-25T00:25:07+0530",
+      "environment": "Local production Next.js, Chromium, fresh Express process, one live upload per trial, same prompt and schema",
+      "httpStatus": 200,
+      "model": "gpt-6.1-terra",
+      "reasoning": "none",
+      "fileBytes": 2108,
+      "textCharacters": 488,
+      "ocr": false,
+      "submitToResultDomMs": 3362.300000011921,
+      "submitToSecondAnimationFrameMs": 3368.600000023842,
+      "browserRequestMs": 3359.0,
+      "expressMs": 3355.365,
+      "stagesMs": {
+        "browserForm": 1.5,
+        "transportAndProxyResidual": 3.6350000000002183,
+        "expressUploadAndChecks": 4.192599999999857,
+        "document": 347.89020000000005,
+        "openaiWithSdk": 3002.5443,
+        "validation": 0.1313000000000102,
+        "normalization": 0.04519999999956781,
+        "sendJson": 0.5614000000005035,
+        "browserResponseToDom": 1.800000011920929
+      },
+      "documentBreakdownMs": {
+        "imports": 263.2699999958277,
+        "stdin": 0.14210003428161144,
+        "pdfExtraction": 11.34599995566532,
+        "processAndIOMisc": 73.13210001422544
+      },
+      "openaiAttempts": [
+        {
+          "httpStatus": 200,
+          "requestToHeadersMs": 2988.8886,
+          "providerProcessingHeader": "2871"
+        }
+      ],
+      "usage": {
+        "input_tokens": 410,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 142,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 552
+      },
+      "skills": [
+        "Node.js",
+        "Express",
+        "React",
+        "Python",
+        "AWS"
+      ],
+      "notes": "Transport includes Next.js and local networking in both directions, estimated by subtraction. DOM time excludes page load and file selection. OpenAI includes network, SDK and response parsing. No burst test.",
+      "trial": 3,
+      "requestedModel": "gpt-6.1-terra",
+      "requestedEffort": "none",
+      "rawSkills": [
+        "Node.js",
+        "Express",
+        "React",
+        "Python",
+        "AWS"
+      ],
+      "resume": {
+        "fullName": "Maya Rao",
+        "email": "maya.rao@example.com",
+        "phone": null,
+        "skills": [
+          "Node.js",
+          "Express",
+          "React",
+          "Python",
+          "AWS"
+        ],
+        "projects": [],
+        "certifications": [],
+        "experience": [
+          {
+            "employer": "Harborline Commerce",
+            "title": "Software Engineer",
+            "dates": "January 2021 through December 2024",
+            "highlights": [
+              "Maintained Node.js and Express checkout APIs, including validation, retry handling, and integration tests.",
+              "Modified existing React components to display a new checkout error message.",
+              "Team migrated the checkout infrastructure to AWS."
+            ]
+          }
+        ],
+        "education": [
+          {
+            "institution": null,
+            "qualification": "B.S. in Computer Science, 2020"
+          }
+        ]
+      },
+      "preservedDetails": {
+        "teamAWS": true,
+        "graduationYear": true,
+        "limitedReactScope": false,
+        "throughoutRole": false
+      }
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "resume-parser-assignment",
+  "private": true,
+  "workspaces": [
+    "apps/api",
+    "apps/web"
+  ],
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "dev": "node --env-file-if-exists=.env scripts/local.mjs dev",
+    "build": "npm run build --workspace @resume/web",
+    "test": "node scripts/local.mjs test"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.0",
+    "embedded-postgres": "18.7.0-beta.19"
+  }
+}

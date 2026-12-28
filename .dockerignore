@@ -1,0 +1,9 @@
+**
+!package.json
+!package-lock.json
+!pyproject.toml
+!uv.lock
+!apps/api/package.json
+!apps/api/src/*.js
+!apps/web/package.json
+!parser/extract.py

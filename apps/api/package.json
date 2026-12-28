@@ -1,0 +1,19 @@
+{
+  "name": "@resume/api",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node --env-file-if-exists=../../.env --watch src/server.js",
+    "dev:worker": "node --env-file-if-exists=../../.env --watch src/worker.js",
+    "start": "node --env-file-if-exists=../../.env src/server.js",
+    "worker": "node --env-file-if-exists=../../.env src/worker.js"
+  },
+  "dependencies": {
+    "@vercel/queue": "^0.12.1",
+    "express": "^5.2.0",
+    "multer": "^2.1.1",
+    "openai": "^7.82.1",
+    "pg": "^8.23.1",
+    "zod": "^4.0.0"
+  }
+}

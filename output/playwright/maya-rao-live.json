@@ -1,0 +1,34 @@
+{
+  "resume": {
+    "fullName": "Maya Rao",
+    "email": "maya.rao@example.com",
+    "phone": null,
+    "skills": [
+      "Node.js",
+      "Express",
+      "React",
+      "Python",
+      "AWS"
+    ],
+    "projects": [],
+    "certifications": [],
+    "experience": [
+      {
+        "employer": "Harborline Commerce",
+        "title": "Software Engineer",
+        "dates": "January 2021 through December 2024",
+        "highlights": [
+          "Maintained Node.js and Express checkout APIs, including validation, retry handling, and integration tests.",
+          "Modified existing React components to display a new checkout error message.",
+          "Part of a team that migrated checkout infrastructure to AWS."
+        ]
+      }
+    ],
+    "education": [
+      {
+        "institution": null,
+        "qualification": "B.S. in Computer Science, 2020"
+      }
+    ]
+  }
+}
