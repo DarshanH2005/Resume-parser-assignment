@@ -1,0 +1,3380 @@
+{
+  "started": "2026-12-28T06:55:16.110Z",
+  "sample": "01-maya-rao-professional.pdf",
+  "method": "One batch per setting. Same extracted text. SDK through validation, no retries. No queue or browser.",
+  "probes": [],
+  "batches": [
+    {
+      "count": 10,
+      "assess": false,
+      "peak": 10,
+      "elapsedMs": 3608,
+      "passed": 10,
+      "failed": 0,
+      "perSecond": 2.772,
+      "p95Ms": 3590,
+      "maxMs": 3590,
+      "inputTokens": 4660,
+      "outputTokens": 1602,
+      "totalTokens": 6262,
+      "medianMs": 2824,
+      "meanTokens": 626,
+      "rows": [
+        {
+          "http": 200,
+          "limits": {
+            "x-ratelimit-limit-requests": "30000",
+            "x-ratelimit-limit-tokens": "180000000",
+            "x-ratelimit-remaining-requests": "29999",
+            "x-ratelimit-remaining-tokens": "180000000",
+            "x-ratelimit-reset-requests": "2ms",
+            "x-ratelimit-reset-tokens": "0s"
+          },
+          "model": "gpt-6-luna",
+          "usage": {
+            "input_tokens": 466,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 205,
+            "output_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "total_tokens": 671
+          },
+          "ok": true,
+          "ms": 2995
+        },
+        {
+          "http": 200,
+          "limits": {
+            "x-ratelimit-limit-requests": "30000",
+            "x-ratelimit-limit-tokens": "180000000",
+            "x-ratelimit-remaining-requests": "29999",
+            "x-ratelimit-remaining-tokens": "180000000",
+            "x-ratelimit-reset-requests": "2ms",
+            "x-ratelimit-reset-tokens": "0s"
+          },
+          "model": "gpt-6-luna",
+          "usage": {
+            "input_tokens": 466,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 149,
+            "output_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "total_tokens": 615
+          },
+          "ok": true,
+          "ms": 2737
+        },
+        {
+          "http": 200,
+          "limits": {
+            "x-ratelimit-limit-requests": "30000",
+            "x-ratelimit-limit-tokens": "180000000",
+            "x-ratelimit-remaining-requests": "29999",
+            "x-ratelimit-remaining-tokens": "180000000",
+            "x-ratelimit-reset-requests": "2ms",
+            "x-ratelimit-reset-tokens": "0s"
+          },
+          "model": "gpt-6-luna",
+          "usage": {
+            "input_tokens": 466,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 149,
+            "output_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "total_tokens": 615
+          },
+          "ok": true,
+          "ms": 2790
+        },
+        {
+          "http": 200,
+          "limits": {
+            "x-ratelimit-limit-requests": "30000",
+            "x-ratelimit-limit-tokens": "180000000",
+            "x-ratelimit-remaining-requests": "29999",
+            "x-ratelimit-remaining-tokens": "179999232",
+            "x-ratelimit-reset-requests": "2ms",
+            "x-ratelimit-reset-tokens": "0s"
+          },
+          "model": "gpt-6-luna",
+          "usage": {
+            "input_tokens": 466,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 149,
+            "output_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "total_tokens": 615
+          },
+          "ok": true,
+          "ms": 2810
+        },
+        {
+          "http": 200,
+          "limits": {
+            "x-ratelimit-limit-requests": "30000",
+            "x-ratelimit-limit-tokens": "180000000",
+            "x-ratelimit-remaining-requests": "29997",
+            "x-ratelimit-remaining-tokens": "180000000",
+            "x-ratelimit-reset-requests": "4ms",
+            "x-ratelimit-reset-tokens": "0s"
+          },
+          "model": "gpt-6-luna",
+          "usage": {
+            "input_tokens": 466,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 149,
+            "output_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "total_tokens": 615
+          },
+          "ok": true,
+          "ms": 2838
+        },
+        {
+          "http": 200,
+          "limits": {
+            "x-ratelimit-limit-requests": "30000",
+            "x-ratelimit-limit-tokens": "180000000",
+            "x-ratelimit-remaining-requests": "29999",
+            "x-ratelimit-remaining-tokens": "180000000",
+            "x-ratelimit-reset-requests": "2ms",
+            "x-ratelimit-reset-tokens": "0s"
+          },
+          "model": "gpt-6-luna",
+          "usage": {
+            "input_tokens": 466,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 149,
+            "output_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "total_tokens": 615
+          },
+          "ok": true,
+          "ms": 3065
+        },
+        {
+          "http": 200,
+          "limits": {
+            "x-ratelimit-limit-requests": "30000",
+            "x-ratelimit-limit-tokens": "180000000",
+            "x-ratelimit-remaining-requests": "29999",
+            "x-ratelimit-remaining-tokens": "180000000",
+            "x-ratelimit-reset-requests": "2ms",
+            "x-ratelimit-reset-tokens": "0s"
+          },
+          "model": "gpt-6-luna",
+          "usage": {
+            "input_tokens": 466,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 149,
+            "output_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "total_tokens": 615
+          },
+          "ok": true,
+          "ms": 2804
+        },
+        {
+          "http": 200,
+          "limits": {
+            "x-ratelimit-limit-requests": "30000",
+            "x-ratelimit-limit-tokens": "180000000",
+            "x-ratelimit-remaining-requests": "29999",
+            "x-ratelimit-remaining-tokens": "180000000",
+            "x-ratelimit-reset-requests": "2ms",
+            "x-ratelimit-reset-tokens": "0s"
+          },
+          "model": "gpt-6-luna",
+          "usage": {
+            "input_tokens": 466,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 205,
+            "output_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "total_tokens": 671
+          },
+          "ok": true,
+          "ms": 3590
+        },
+        {
+          "http": 200,
+          "limits": {
+            "x-ratelimit-limit-requests": "30000",
+            "x-ratelimit-limit-tokens": "180000000",
+            "x-ratelimit-remaining-requests": "29999",
+            "x-ratelimit-remaining-tokens": "180000000",
+            "x-ratelimit-reset-requests": "2ms",
+            "x-ratelimit-reset-tokens": "0s"
+          },
+          "model": "gpt-6-luna",
+          "usage": {
+            "input_tokens": 466,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 149,
+            "output_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "total_tokens": 615
+          },
+          "ok": true,
+          "ms": 2788
+        },
+        {
+          "http": 200,
+          "limits": {
+            "x-ratelimit-limit-requests": "30000",
+            "x-ratelimit-limit-tokens": "180000000",
+            "x-ratelimit-remaining-requests": "29999",
+            "x-ratelimit-remaining-tokens": "180000000",
+            "x-ratelimit-reset-requests": "2ms",
+            "x-ratelimit-reset-tokens": "0s"
+          },
+          "model": "gpt-6-luna",
+          "usage": {
+            "input_tokens": 466,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 149,
+            "output_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "total_tokens": 615
+          },
+          "ok": true,
+          "ms": 3083
+        }
+      ]
+    },
+    {
+      "count": 20,
+      "assess": false,
+      "peak": 20,
+      "elapsedMs": 1484,
+      "passed": 20,
+      "failed": 0,
+      "perSecond": 13.477,
+      "p95Ms": 1462,
+      "maxMs": 1483,
+      "inputTokens": 9320,
+      "outputTokens": 3172,
+      "totalTokens": 12492,
+      "medianMs": 1238.5,
+      "meanTokens": 625,
+      "rows": [
+        {
+          "http": 200,
+          "limits": {
+            "x-ratelimit-limit-requests": "30000",
+            "x-ratelimit-limit-tokens": "180000000",
+            "x-ratelimit-remaining-requests": "29996",
+            "x-ratelimit-remaining-tokens": "179989791",
+            "x-ratelimit-reset-requests": "6ms",
+            "x-ratelimit-reset-tokens": "3ms"
+          },
+          "model": "gpt-6-luna",
+          "usage": {
+            "input_tokens": 466,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 149,
+            "output_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "total_tokens": 615
+          },
+          "ok": true,
+          "ms": 1161
+        },
+        {
+          "http": 200,
+          "limits": {
+            "x-ratelimit-limit-requests": "30000",
+            "x-ratelimit-limit-tokens": "180000000",
+            "x-ratelimit-remaining-requests": "29995",
+            "x-ratelimit-remaining-tokens": "179983788",
+            "x-ratelimit-reset-requests": "9ms",
+            "x-ratelimit-reset-tokens": "5ms"
+          },
+          "model": "gpt-6-luna",
+          "usage": {
+            "input_tokens": 466,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 213,
+            "output_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "total_tokens": 679
+          },
+          "ok": true,
+          "ms": 1483
+        },
+        {
+          "http": 200,
+          "limits": {
+            "x-ratelimit-limit-requests": "30000",
+            "x-ratelimit-limit-tokens": "180000000",
+            "x-ratelimit-remaining-requests": "29997",
+            "x-ratelimit-remaining-tokens": "180000000",
+            "x-ratelimit-reset-requests": "5ms",
+            "x-ratelimit-reset-tokens": "0s"
+          },
+          "model": "gpt-6-luna",
+          "usage": {
+            "input_tokens": 466,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 149,
+            "output_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "total_tokens": 615
+          },
+          "ok": true,
+          "ms": 1172
+        },
+        {
+          "http": 200,
+          "limits": {
+            "x-ratelimit-limit-requests": "30000",
+            "x-ratelimit-limit-tokens": "180000000",
+            "x-ratelimit-remaining-requests": "29997",
+            "x-ratelimit-remaining-tokens": "180000000",
+            "x-ratelimit-reset-requests": "4ms",
+            "x-ratelimit-reset-tokens": "0s"
+          },
+          "model": "gpt-6-luna",
+          "usage": {
+            "input_tokens": 466,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 149,
+            "output_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "total_tokens": 615
+          },
+          "ok": true,
+          "ms": 1192
+        },
+        {
+          "http": 200,
+          "limits": {
+            "x-ratelimit-limit-requests": "30000",
+            "x-ratelimit-limit-tokens": "180000000",
+            "x-ratelimit-remaining-requests": "29993",
+            "x-ratelimit-remaining-tokens": "179999994",
+            "x-ratelimit-reset-requests": "12ms",
+            "x-ratelimit-reset-tokens": "0s"
+          },
+          "model": "gpt-6-luna",
+          "usage": {
+            "input_tokens": 466,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 149,
+            "output_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "total_tokens": 615
+          },
+          "ok": true,
+          "ms": 1160
+        },
+        {
+          "http": 200,
+          "limits": {
+            "x-ratelimit-limit-requests": "30000",
+            "x-ratelimit-limit-tokens": "180000000",
+            "x-ratelimit-remaining-requests": "29994",
+            "x-ratelimit-remaining-tokens": "179998380",
+            "x-ratelimit-reset-requests": "10ms",
+            "x-ratelimit-reset-tokens": "0s"
+          },
+          "model": "gpt-6-luna",
+          "usage": {
+            "input_tokens": 466,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 149,
+            "output_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "total_tokens": 615
+          },
+          "ok": true,
+          "ms": 1277
+        },
+        {
+          "http": 200,
+          "limits": {
+            "x-ratelimit-limit-requests": "30000",
+            "x-ratelimit-limit-tokens": "180000000",
+            "x-ratelimit-remaining-requests": "29999",
+            "x-ratelimit-remaining-tokens": "180000000",
+            "x-ratelimit-reset-requests": "2ms",
+            "x-ratelimit-reset-tokens": "0s"
+          },
+          "model": "gpt-6-luna",
+          "usage": {
+            "input_tokens": 466,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 149,
+            "output_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "total_tokens": 615
+          },
+          "ok": true,
+          "ms": 1157
+        },
+        {
+          "http": 200,
+          "limits": {
+            "x-ratelimit-limit-requests": "30000",
+            "x-ratelimit-limit-tokens": "180000000",
+            "x-ratelimit-remaining-requests": "29995",
+            "x-ratelimit-remaining-tokens": "179954541",
+            "x-ratelimit-reset-requests": "9ms",
+            "x-ratelimit-reset-tokens": "15ms"
+          },
+          "model": "gpt-6-luna",
+          "usage": {
+            "input_tokens": 466,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 149,
+            "output_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "total_tokens": 615
+          },
+          "ok": true,
+          "ms": 1242
+        },
+        {
+          "http": 200,
+          "limits": {
+            "x-ratelimit-limit-requests": "30000",
+            "x-ratelimit-limit-tokens": "180000000",
+            "x-ratelimit-remaining-requests": "29994",
+            "x-ratelimit-remaining-tokens": "180000000",
+            "x-ratelimit-reset-requests": "11ms",
+            "x-ratelimit-reset-tokens": "0s"
+          },
+          "model": "gpt-6-luna",
+          "usage": {
+            "input_tokens": 466,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 149,
+            "output_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "total_tokens": 615
+          },
+          "ok": true,
+          "ms": 1353
+        },
+        {
+          "http": 200,
+          "limits": {
+            "x-ratelimit-limit-requests": "30000",
+            "x-ratelimit-limit-tokens": "180000000",
+            "x-ratelimit-remaining-requests": "29997",
+            "x-ratelimit-remaining-tokens": "180000000",
+            "x-ratelimit-reset-requests": "4ms",
+            "x-ratelimit-reset-tokens": "0s"
+          },
+          "model": "gpt-6-luna",
+          "usage": {
+            "input_tokens": 466,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 149,
+            "output_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "total_tokens": 615
+          },
+          "ok": true,
+          "ms": 1143
+        },
+        {
+          "http": 200,
+          "limits": {
+            "x-ratelimit-limit-requests": "30000",
+            "x-ratelimit-limit-tokens": "180000000",
+            "x-ratelimit-remaining-requests": "29999",
+            "x-ratelimit-remaining-tokens": "179988846",
+            "x-ratelimit-reset-requests": "2ms",
+            "x-ratelimit-reset-tokens": "3ms"
+          },
+          "model": "gpt-6-luna",
+          "usage": {
+            "input_tokens": 466,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 149,
+            "output_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "total_tokens": 615
+          },
+          "ok": true,
+          "ms": 1269
+        },
+        {
+          "http": 200,
+          "limits": {
+            "x-ratelimit-limit-requests": "30000",
+            "x-ratelimit-limit-tokens": "180000000",
+            "x-ratelimit-remaining-requests": "29997",
+            "x-ratelimit-remaining-tokens": "180000000",
+            "x-ratelimit-reset-requests": "4ms",
+            "x-ratelimit-reset-tokens": "0s"
+          },
+          "model": "gpt-6-luna",
+          "usage": {
+            "input_tokens": 466,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 213,
+            "output_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "total_tokens": 679
+          },
+          "ok": true,
+          "ms": 1404
+        },
+        {
+          "http": 200,
+          "limits": {
+            "x-ratelimit-limit-requests": "30000",
+            "x-ratelimit-limit-tokens": "180000000",
+            "x-ratelimit-remaining-requests": "29998",
+            "x-ratelimit-remaining-tokens": "180000000",
+            "x-ratelimit-reset-requests": "3ms",
+            "x-ratelimit-reset-tokens": "0s"
+          },
+          "model": "gpt-6-luna",
+          "usage": {
+            "input_tokens": 466,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 149,
+            "output_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "total_tokens": 615
+          },
+          "ok": true,
+          "ms": 1194
+        },
+        {
+          "http": 200,
+          "limits": {
+            "x-ratelimit-limit-requests": "30000",
+            "x-ratelimit-limit-tokens": "180000000",
+            "x-ratelimit-remaining-requests": "29998",
+            "x-ratelimit-remaining-tokens": "180000000",
+            "x-ratelimit-reset-requests": "3ms",
+            "x-ratelimit-reset-tokens": "0s"
+          },
+          "model": "gpt-6-luna",
+          "usage": {
+            "input_tokens": 466,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 149,
+            "output_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "total_tokens": 615
+          },
+          "ok": true,
+          "ms": 1266
+        },
+        {
+          "http": 200,
+          "limits": {
+            "x-ratelimit-limit-requests": "30000",
+            "x-ratelimit-limit-tokens": "180000000",
+            "x-ratelimit-remaining-requests": "29999",
+            "x-ratelimit-remaining-tokens": "180000000",
+            "x-ratelimit-reset-requests": "2ms",
+            "x-ratelimit-reset-tokens": "0s"
+          },
+          "model": "gpt-6-luna",
+          "usage": {
+            "input_tokens": 466,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 213,
+            "output_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "total_tokens": 679
+          },
+          "ok": true,
+          "ms": 1365
+        },
+        {
+          "http": 200,
+          "limits": {
+            "x-ratelimit-limit-requests": "30000",
+            "x-ratelimit-limit-tokens": "180000000",
+            "x-ratelimit-remaining-requests": "29996",
+            "x-ratelimit-remaining-tokens": "180000000",
+            "x-ratelimit-reset-requests": "6ms",
+            "x-ratelimit-reset-tokens": "0s"
+          },
+          "model": "gpt-6-luna",
+          "usage": {
+            "input_tokens": 466,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 149,
+            "output_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "total_tokens": 615
+          },
+          "ok": true,
+          "ms": 1462
+        },
+        {
+          "http": 200,
+          "limits": {
+            "x-ratelimit-limit-requests": "30000",
+            "x-ratelimit-limit-tokens": "180000000",
+            "x-ratelimit-remaining-requests": "29999",
+            "x-ratelimit-remaining-tokens": "180000000",
+            "x-ratelimit-reset-requests": "2ms",
+            "x-ratelimit-reset-tokens": "0s"
+          },
+          "model": "gpt-6-luna",
+          "usage": {
+            "input_tokens": 466,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 149,
+            "output_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "total_tokens": 615
+          },
+          "ok": true,
+          "ms": 1292
+        },
+        {
+          "http": 200,
+          "limits": {
+            "x-ratelimit-limit-requests": "30000",
+            "x-ratelimit-limit-tokens": "180000000",
+            "x-ratelimit-remaining-requests": "29999",
+            "x-ratelimit-remaining-tokens": "180000000",
+            "x-ratelimit-reset-requests": "2ms",
+            "x-ratelimit-reset-tokens": "0s"
+          },
+          "model": "gpt-6-luna",
+          "usage": {
+            "input_tokens": 466,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 149,
+            "output_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "total_tokens": 615
+          },
+          "ok": true,
+          "ms": 1235
+        },
+        {
+          "http": 200,
+          "limits": {
+            "x-ratelimit-limit-requests": "30000",
+            "x-ratelimit-limit-tokens": "180000000",
+            "x-ratelimit-remaining-requests": "29995",
+            "x-ratelimit-remaining-tokens": "180000000",
+            "x-ratelimit-reset-requests": "8ms",
+            "x-ratelimit-reset-tokens": "0s"
+          },
+          "model": "gpt-6-luna",
+          "usage": {
+            "input_tokens": 466,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 149,
+            "output_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "total_tokens": 615
+          },
+          "ok": true,
+          "ms": 1148
+        },
+        {
+          "http": 200,
+          "limits": {
+            "x-ratelimit-limit-requests": "30000",
+            "x-ratelimit-limit-tokens": "180000000",
+            "x-ratelimit-remaining-requests": "29999",
+            "x-ratelimit-remaining-tokens": "180000000",
+            "x-ratelimit-reset-requests": "2ms",
+            "x-ratelimit-reset-tokens": "0s"
+          },
+          "model": "gpt-6-luna",
+          "usage": {
+            "input_tokens": 466,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 149,
+            "output_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "total_tokens": 615
+          },
+          "ok": true,
+          "ms": 1222
+        }
+      ]
+    },
+    {
+      "count": 30,
+      "assess": false,
+      "peak": 30,
+      "elapsedMs": 1633,
+      "passed": 30,
+      "failed": 0,
+      "perSecond": 18.371,
+      "p95Ms": 1531,
+      "maxMs": 1605,
+      "inputTokens": 13980,
+      "outputTokens": 5086,
+      "totalTokens": 19066,
+      "medianMs": 1270,
+      "meanTokens": 636,
+      "rows": [
+        {
+          "http": 200,
+          "limits": {
+            "x-ratelimit-limit-requests": "30000",
+            "x-ratelimit-limit-tokens": "180000000",
+            "x-ratelimit-remaining-requests": "29996",
+            "x-ratelimit-remaining-tokens": "180000000",
+            "x-ratelimit-reset-requests": "7ms",
+            "x-ratelimit-reset-tokens": "0s"
+          },
+          "model": "gpt-6-luna",
+          "usage": {
+            "input_tokens": 466,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 149,
+            "output_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "total_tokens": 615
+          },
+          "ok": true,
+          "ms": 1264
+        },
+        {
+          "http": 200,
+          "limits": {
+            "x-ratelimit-limit-requests": "30000",
+            "x-ratelimit-limit-tokens": "180000000",
+            "x-ratelimit-remaining-requests": "29995",
+            "x-ratelimit-remaining-tokens": "180000000",
+            "x-ratelimit-reset-requests": "8ms",
+            "x-ratelimit-reset-tokens": "0s"
+          },
+          "model": "gpt-6-luna",
+          "usage": {
+            "input_tokens": 466,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 213,
+            "output_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "total_tokens": 679
+          },
+          "ok": true,
+          "ms": 1354
+        },
+        {
+          "http": 200,
+          "limits": {
+            "x-ratelimit-limit-requests": "30000",
+            "x-ratelimit-limit-tokens": "180000000",
+            "x-ratelimit-remaining-requests": "29999",
+            "x-ratelimit-remaining-tokens": "180000000",
+            "x-ratelimit-reset-requests": "2ms",
+            "x-ratelimit-reset-tokens": "0s"
+          },
+          "model": "gpt-6-luna",
+          "usage": {
+            "input_tokens": 466,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 149,
+            "output_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "total_tokens": 615
+          },
+          "ok": true,
+          "ms": 1144
+        },
+        {
+          "http": 200,
+          "limits": {
+            "x-ratelimit-limit-requests": "30000",
+            "x-ratelimit-limit-tokens": "180000000",
+            "x-ratelimit-remaining-requests": "29998",
+            "x-ratelimit-remaining-tokens": "180000000",
+            "x-ratelimit-reset-requests": "3ms",
+            "x-ratelimit-reset-tokens": "0s"
+          },
+          "model": "gpt-6-luna",
+          "usage": {
+            "input_tokens": 466,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 205,
+            "output_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "total_tokens": 671
+          },
+          "ok": true,
+          "ms": 1448
+        },
+        {
+          "http": 200,
+          "limits": {
+            "x-ratelimit-limit-requests": "30000",
+            "x-ratelimit-limit-tokens": "180000000",
+            "x-ratelimit-remaining-requests": "29999",
+            "x-ratelimit-remaining-tokens": "180000000",
+            "x-ratelimit-reset-requests": "2ms",
+            "x-ratelimit-reset-tokens": "0s"
+          },
+          "model": "gpt-6-luna",
+          "usage": {
+            "input_tokens": 466,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 149,
+            "output_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "total_tokens": 615
+          },
+          "ok": true,
+          "ms": 1269
+        },
+        {
+          "http": 200,
+          "limits": {
+            "x-ratelimit-limit-requests": "30000",
+            "x-ratelimit-limit-tokens": "180000000",
+            "x-ratelimit-remaining-requests": "29996",
+            "x-ratelimit-remaining-tokens": "180000000",
+            "x-ratelimit-reset-requests": "6ms",
+            "x-ratelimit-reset-tokens": "0s"
+          },
+          "model": "gpt-6-luna",
+          "usage": {
+            "input_tokens": 466,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 149,
+            "output_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "total_tokens": 615
+          },
+          "ok": true,
+          "ms": 1133
+        },
+        {
+          "http": 200,
+          "limits": {
+            "x-ratelimit-limit-requests": "30000",
+            "x-ratelimit-limit-tokens": "180000000",
+            "x-ratelimit-remaining-requests": "29999",
+            "x-ratelimit-remaining-tokens": "180000000",
+            "x-ratelimit-reset-requests": "2ms",
+            "x-ratelimit-reset-tokens": "0s"
+          },
+          "model": "gpt-6-luna",
+          "usage": {
+            "input_tokens": 466,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 149,
+            "output_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "total_tokens": 615
+          },
+          "ok": true,
+          "ms": 1249
+        },
+        {
+          "http": 200,
+          "limits": {
+            "x-ratelimit-limit-requests": "30000",
+            "x-ratelimit-limit-tokens": "180000000",
+            "x-ratelimit-remaining-requests": "29997",
+            "x-ratelimit-remaining-tokens": "180000000",
+            "x-ratelimit-reset-requests": "4ms",
+            "x-ratelimit-reset-tokens": "0s"
+          },
+          "model": "gpt-6-luna",
+          "usage": {
+            "input_tokens": 466,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 149,
+            "output_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "total_tokens": 615
+          },
+          "ok": true,
+          "ms": 1229
+        },
+        {
+          "http": 200,
+          "limits": {
+            "x-ratelimit-limit-requests": "30000",
+            "x-ratelimit-limit-tokens": "180000000",
+            "x-ratelimit-remaining-requests": "29995",
+            "x-ratelimit-remaining-tokens": "179993286",
+            "x-ratelimit-reset-requests": "9ms",
+            "x-ratelimit-reset-tokens": "2ms"
+          },
+          "model": "gpt-6-luna",
+          "usage": {
+            "input_tokens": 466,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 149,
+            "output_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "total_tokens": 615
+          },
+          "ok": true,
+          "ms": 1271
+        },
+        {
+          "http": 200,
+          "limits": {
+            "x-ratelimit-limit-requests": "30000",
+            "x-ratelimit-limit-tokens": "180000000",
+            "x-ratelimit-remaining-requests": "29992",
+            "x-ratelimit-remaining-tokens": "180000000",
+            "x-ratelimit-reset-requests": "14ms",
+            "x-ratelimit-reset-tokens": "0s"
+          },
+          "model": "gpt-6-luna",
+          "usage": {
+            "input_tokens": 466,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 149,
+            "output_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "total_tokens": 615
+          },
+          "ok": true,
+          "ms": 1207
+        },
+        {
+          "http": 200,
+          "limits": {
+            "x-ratelimit-limit-requests": "30000",
+            "x-ratelimit-limit-tokens": "180000000",
+            "x-ratelimit-remaining-requests": "29995",
+            "x-ratelimit-remaining-tokens": "180000000",
+            "x-ratelimit-reset-requests": "8ms",
+            "x-ratelimit-reset-tokens": "0s"
+          },
+          "model": "gpt-6-luna",
+          "usage": {
+            "input_tokens": 466,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 149,
+            "output_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "total_tokens": 615
+          },
+          "ok": true,
+          "ms": 1346
+        },
+        {
+          "http": 200,
+          "limits": {
+            "x-ratelimit-limit-requests": "30000",
+            "x-ratelimit-limit-tokens": "180000000",
+            "x-ratelimit-remaining-requests": "29996",
+            "x-ratelimit-remaining-tokens": "180000000",
+            "x-ratelimit-reset-requests": "6ms",
+            "x-ratelimit-reset-tokens": "0s"
+          },
+          "model": "gpt-6-luna",
+          "usage": {
+            "input_tokens": 466,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 213,
+            "output_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "total_tokens": 679
+          },
+          "ok": true,
+          "ms": 1480
+        },
+        {
+          "http": 200,
+          "limits": {
+            "x-ratelimit-limit-requests": "30000",
+            "x-ratelimit-limit-tokens": "180000000",
+            "x-ratelimit-remaining-requests": "29994",
+            "x-ratelimit-remaining-tokens": "180000000",
+            "x-ratelimit-reset-requests": "10ms",
+            "x-ratelimit-reset-tokens": "0s"
+          },
+          "model": "gpt-6-luna",
+          "usage": {
+            "input_tokens": 466,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 149,
+            "output_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "total_tokens": 615
+          },
+          "ok": true,
+          "ms": 1393
+        },
+        {
+          "http": 200,
+          "limits": {
+            "x-ratelimit-limit-requests": "30000",
+            "x-ratelimit-limit-tokens": "180000000",
+            "x-ratelimit-remaining-requests": "29998",
+            "x-ratelimit-remaining-tokens": "180000000",
+            "x-ratelimit-reset-requests": "2ms",
+            "x-ratelimit-reset-tokens": "0s"
+          },
+          "model": "gpt-6-luna",
+          "usage": {
+            "input_tokens": 466,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 205,
+            "output_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "total_tokens": 671
+          },
+          "ok": true,
+          "ms": 1414
+        },
+        {
+          "http": 200,
+          "limits": {
+            "x-ratelimit-limit-requests": "30000",
+            "x-ratelimit-limit-tokens": "180000000",
+            "x-ratelimit-remaining-requests": "29994",
+            "x-ratelimit-remaining-tokens": "179992584",
+            "x-ratelimit-reset-requests": "10ms",
+            "x-ratelimit-reset-tokens": "2ms"
+          },
+          "model": "gpt-6-luna",
+          "usage": {
+            "input_tokens": 466,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 149,
+            "output_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "total_tokens": 615
+          },
+          "ok": true,
+          "ms": 1263
+        },
+        {
+          "http": 200,
+          "limits": {
+            "x-ratelimit-limit-requests": "30000",
+            "x-ratelimit-limit-tokens": "180000000",
+            "x-ratelimit-remaining-requests": "29997",
+            "x-ratelimit-remaining-tokens": "180000000",
+            "x-ratelimit-reset-requests": "5ms",
+            "x-ratelimit-reset-tokens": "0s"
+          },
+          "model": "gpt-6-luna",
+          "usage": {
+            "input_tokens": 466,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 149,
+            "output_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "total_tokens": 615
+          },
+          "ok": true,
+          "ms": 1188
+        },
+        {
+          "http": 200,
+          "limits": {
+            "x-ratelimit-limit-requests": "30000",
+            "x-ratelimit-limit-tokens": "180000000",
+            "x-ratelimit-remaining-requests": "29991",
+            "x-ratelimit-remaining-tokens": "179987580",
+            "x-ratelimit-reset-requests": "16ms",
+            "x-ratelimit-reset-tokens": "4ms"
+          },
+          "model": "gpt-6-luna",
+          "usage": {
+            "input_tokens": 466,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 149,
+            "output_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "total_tokens": 615
+          },
+          "ok": true,
+          "ms": 1310
+        },
+        {
+          "http": 200,
+          "limits": {
+            "x-ratelimit-limit-requests": "30000",
+            "x-ratelimit-limit-tokens": "180000000",
+            "x-ratelimit-remaining-requests": "29995",
+            "x-ratelimit-remaining-tokens": "180000000",
+            "x-ratelimit-reset-requests": "9ms",
+            "x-ratelimit-reset-tokens": "0s"
+          },
+          "model": "gpt-6-luna",
+          "usage": {
+            "input_tokens": 466,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 149,
+            "output_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "total_tokens": 615
+          },
+          "ok": true,
+          "ms": 1173
+        },
+        {
+          "http": 200,
+          "limits": {
+            "x-ratelimit-limit-requests": "30000",
+            "x-ratelimit-limit-tokens": "180000000",
+            "x-ratelimit-remaining-requests": "29999",
+            "x-ratelimit-remaining-tokens": "180000000",
+            "x-ratelimit-reset-requests": "2ms",
+            "x-ratelimit-reset-tokens": "0s"
+          },
+          "model": "gpt-6-luna",
+          "usage": {
+            "input_tokens": 466,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 213,
+            "output_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "total_tokens": 679
+          },
+          "ok": true,
+          "ms": 1605
+        },
+        {
+          "http": 200,
+          "limits": {
+            "x-ratelimit-limit-requests": "30000",
+            "x-ratelimit-limit-tokens": "180000000",
+            "x-ratelimit-remaining-requests": "29993",
+            "x-ratelimit-remaining-tokens": "179988846",
+            "x-ratelimit-reset-requests": "13ms",
+            "x-ratelimit-reset-tokens": "3ms"
+          },
+          "model": "gpt-6-luna",
+          "usage": {
+            "input_tokens": 466,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 149,
+            "output_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "total_tokens": 615
+          },
+          "ok": true,
+          "ms": 1133
+        },
+        {
+          "http": 200,
+          "limits": {
+            "x-ratelimit-limit-requests": "30000",
+            "x-ratelimit-limit-tokens": "180000000",
+            "x-ratelimit-remaining-requests": "29997",
+            "x-ratelimit-remaining-tokens": "180000000",
+            "x-ratelimit-reset-requests": "4ms",
+            "x-ratelimit-reset-tokens": "0s"
+          },
+          "model": "gpt-6-luna",
+          "usage": {
+            "input_tokens": 466,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 213,
+            "output_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "total_tokens": 679
+          },
+          "ok": true,
+          "ms": 1530
+        },
+        {
+          "http": 200,
+          "limits": {
+            "x-ratelimit-limit-requests": "30000",
+            "x-ratelimit-limit-tokens": "180000000",
+            "x-ratelimit-remaining-requests": "29999",
+            "x-ratelimit-remaining-tokens": "180000000",
+            "x-ratelimit-reset-requests": "2ms",
+            "x-ratelimit-reset-tokens": "0s"
+          },
+          "model": "gpt-6-luna",
+          "usage": {
+            "input_tokens": 466,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 213,
+            "output_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "total_tokens": 679
+          },
+          "ok": true,
+          "ms": 1476
+        },
+        {
+          "http": 200,
+          "limits": {
+            "x-ratelimit-limit-requests": "30000",
+            "x-ratelimit-limit-tokens": "180000000",
+            "x-ratelimit-remaining-requests": "29996",
+            "x-ratelimit-remaining-tokens": "179990406",
+            "x-ratelimit-reset-requests": "7ms",
+            "x-ratelimit-reset-tokens": "3ms"
+          },
+          "model": "gpt-6-luna",
+          "usage": {
+            "input_tokens": 466,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 149,
+            "output_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "total_tokens": 615
+          },
+          "ok": true,
+          "ms": 1237
+        },
+        {
+          "http": 200,
+          "limits": {
+            "x-ratelimit-limit-requests": "30000",
+            "x-ratelimit-limit-tokens": "180000000",
+            "x-ratelimit-remaining-requests": "29998",
+            "x-ratelimit-remaining-tokens": "180000000",
+            "x-ratelimit-reset-requests": "3ms",
+            "x-ratelimit-reset-tokens": "0s"
+          },
+          "model": "gpt-6-luna",
+          "usage": {
+            "input_tokens": 466,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 205,
+            "output_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "total_tokens": 671
+          },
+          "ok": true,
+          "ms": 1402
+        },
+        {
+          "http": 200,
+          "limits": {
+            "x-ratelimit-limit-requests": "30000",
+            "x-ratelimit-limit-tokens": "180000000",
+            "x-ratelimit-remaining-requests": "29997",
+            "x-ratelimit-remaining-tokens": "180000000",
+            "x-ratelimit-reset-requests": "4ms",
+            "x-ratelimit-reset-tokens": "0s"
+          },
+          "model": "gpt-6-luna",
+          "usage": {
+            "input_tokens": 466,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 213,
+            "output_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "total_tokens": 679
+          },
+          "ok": true,
+          "ms": 1531
+        },
+        {
+          "http": 200,
+          "limits": {
+            "x-ratelimit-limit-requests": "30000",
+            "x-ratelimit-limit-tokens": "180000000",
+            "x-ratelimit-remaining-requests": "29998",
+            "x-ratelimit-remaining-tokens": "179985762",
+            "x-ratelimit-reset-requests": "2ms",
+            "x-ratelimit-reset-tokens": "4ms"
+          },
+          "model": "gpt-6-luna",
+          "usage": {
+            "input_tokens": 466,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 149,
+            "output_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "total_tokens": 615
+          },
+          "ok": true,
+          "ms": 1256
+        },
+        {
+          "http": 200,
+          "limits": {
+            "x-ratelimit-limit-requests": "30000",
+            "x-ratelimit-limit-tokens": "180000000",
+            "x-ratelimit-remaining-requests": "29999",
+            "x-ratelimit-remaining-tokens": "180000000",
+            "x-ratelimit-reset-requests": "2ms",
+            "x-ratelimit-reset-tokens": "0s"
+          },
+          "model": "gpt-6-luna",
+          "usage": {
+            "input_tokens": 466,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 213,
+            "output_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "total_tokens": 679
+          },
+          "ok": true,
+          "ms": 1472
+        },
+        {
+          "http": 200,
+          "limits": {
+            "x-ratelimit-limit-requests": "30000",
+            "x-ratelimit-limit-tokens": "180000000",
+            "x-ratelimit-remaining-requests": "29999",
+            "x-ratelimit-remaining-tokens": "180000000",
+            "x-ratelimit-reset-requests": "2ms",
+            "x-ratelimit-reset-tokens": "0s"
+          },
+          "model": "gpt-6-luna",
+          "usage": {
+            "input_tokens": 466,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 149,
+            "output_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "total_tokens": 615
+          },
+          "ok": true,
+          "ms": 1262
+        },
+        {
+          "http": 200,
+          "limits": {
+            "x-ratelimit-limit-requests": "30000",
+            "x-ratelimit-limit-tokens": "180000000",
+            "x-ratelimit-remaining-requests": "29994",
+            "x-ratelimit-remaining-tokens": "180000000",
+            "x-ratelimit-reset-requests": "10ms",
+            "x-ratelimit-reset-tokens": "0s"
+          },
+          "model": "gpt-6-luna",
+          "usage": {
+            "input_tokens": 466,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 149,
+            "output_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "total_tokens": 615
+          },
+          "ok": true,
+          "ms": 1329
+        },
+        {
+          "http": 200,
+          "limits": {
+            "x-ratelimit-limit-requests": "30000",
+            "x-ratelimit-limit-tokens": "180000000",
+            "x-ratelimit-remaining-requests": "29998",
+            "x-ratelimit-remaining-tokens": "180000000",
+            "x-ratelimit-reset-requests": "3ms",
+            "x-ratelimit-reset-tokens": "0s"
+          },
+          "model": "gpt-6-luna",
+          "usage": {
+            "input_tokens": 466,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 149,
+            "output_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "total_tokens": 615
+          },
+          "ok": true,
+          "ms": 1225
+        }
+      ]
+    },
+    {
+      "count": 50,
+      "assess": false,
+      "peak": 50,
+      "elapsedMs": 1904,
+      "passed": 50,
+      "failed": 0,
+      "perSecond": 26.261,
+      "p95Ms": 1634,
+      "maxMs": 1902,
+      "inputTokens": 23300,
+      "outputTokens": 8002,
+      "totalTokens": 31302,
+      "medianMs": 1296,
+      "meanTokens": 626,
+      "rows": [
+        {
+          "http": 200,
+          "limits": {
+            "x-ratelimit-limit-requests": "30000",
+            "x-ratelimit-limit-tokens": "180000000",
+            "x-ratelimit-remaining-requests": "29998",
+            "x-ratelimit-remaining-tokens": "180000000",
+            "x-ratelimit-reset-requests": "2ms",
+            "x-ratelimit-reset-tokens": "0s"
+          },
+          "model": "gpt-6-luna",
+          "usage": {
+            "input_tokens": 466,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 149,
+            "output_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "total_tokens": 615
+          },
+          "ok": true,
+          "ms": 1167
+        },
+        {
+          "http": 200,
+          "limits": {
+            "x-ratelimit-limit-requests": "30000",
+            "x-ratelimit-limit-tokens": "180000000",
+            "x-ratelimit-remaining-requests": "29980",
+            "x-ratelimit-remaining-tokens": "180000000",
+            "x-ratelimit-reset-requests": "39ms",
+            "x-ratelimit-reset-tokens": "0s"
+          },
+          "model": "gpt-6-luna",
+          "usage": {
+            "input_tokens": 466,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 149,
+            "output_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "total_tokens": 615
+          },
+          "ok": true,
+          "ms": 1289
+        },
+        {
+          "http": 200,
+          "limits": {
+            "x-ratelimit-limit-requests": "30000",
+            "x-ratelimit-limit-tokens": "180000000",
+            "x-ratelimit-remaining-requests": "29999",
+            "x-ratelimit-remaining-tokens": "180000000",
+            "x-ratelimit-reset-requests": "2ms",
+            "x-ratelimit-reset-tokens": "0s"
+          },
+          "model": "gpt-6-luna",
+          "usage": {
+            "input_tokens": 466,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 149,
+            "output_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "total_tokens": 615
+          },
+          "ok": true,
+          "ms": 1902
+        },
+        {
+          "http": 200,
+          "limits": {
+            "x-ratelimit-limit-requests": "30000",
+            "x-ratelimit-limit-tokens": "180000000",
+            "x-ratelimit-remaining-requests": "29978",
+            "x-ratelimit-remaining-tokens": "179999580",
+            "x-ratelimit-reset-requests": "43ms",
+            "x-ratelimit-reset-tokens": "0s"
+          },
+          "model": "gpt-6-luna",
+          "usage": {
+            "input_tokens": 466,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 149,
+            "output_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "total_tokens": 615
+          },
+          "ok": true,
+          "ms": 1299
+        },
+        {
+          "http": 200,
+          "limits": {
+            "x-ratelimit-limit-requests": "30000",
+            "x-ratelimit-limit-tokens": "180000000",
+            "x-ratelimit-remaining-requests": "29985",
+            "x-ratelimit-remaining-tokens": "180000000",
+            "x-ratelimit-reset-requests": "28ms",
+            "x-ratelimit-reset-tokens": "0s"
+          },
+          "model": "gpt-6-luna",
+          "usage": {
+            "input_tokens": 466,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 149,
+            "output_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "total_tokens": 615
+          },
+          "ok": true,
+          "ms": 1364
+        },
+        {
+          "http": 200,
+          "limits": {
+            "x-ratelimit-limit-requests": "30000",
+            "x-ratelimit-limit-tokens": "180000000",
+            "x-ratelimit-remaining-requests": "29988",
+            "x-ratelimit-remaining-tokens": "180000000",
+            "x-ratelimit-reset-requests": "23ms",
+            "x-ratelimit-reset-tokens": "0s"
+          },
+          "model": "gpt-6-luna",
+          "usage": {
+            "input_tokens": 466,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 149,
+            "output_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "total_tokens": 615
+          },
+          "ok": true,
+          "ms": 1294
+        },
+        {
+          "http": 200,
+          "limits": {
+            "x-ratelimit-limit-requests": "30000",
+            "x-ratelimit-limit-tokens": "180000000",
+            "x-ratelimit-remaining-requests": "29999",
+            "x-ratelimit-remaining-tokens": "180000000",
+            "x-ratelimit-reset-requests": "2ms",
+            "x-ratelimit-reset-tokens": "0s"
+          },
+          "model": "gpt-6-luna",
+          "usage": {
+            "input_tokens": 466,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 205,
+            "output_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "total_tokens": 671
+          },
+          "ok": true,
+          "ms": 1525
+        },
+        {
+          "http": 200,
+          "limits": {
+            "x-ratelimit-limit-requests": "30000",
+            "x-ratelimit-limit-tokens": "180000000",
+            "x-ratelimit-remaining-requests": "29999",
+            "x-ratelimit-remaining-tokens": "180000000",
+            "x-ratelimit-reset-requests": "2ms",
+            "x-ratelimit-reset-tokens": "0s"
+          },
+          "model": "gpt-6-luna",
+          "usage": {
+            "input_tokens": 466,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 149,
+            "output_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "total_tokens": 615
+          },
+          "ok": true,
+          "ms": 1191
+        },
+        {
+          "http": 200,
+          "limits": {
+            "x-ratelimit-limit-requests": "30000",
+            "x-ratelimit-limit-tokens": "180000000",
+            "x-ratelimit-remaining-requests": "29998",
+            "x-ratelimit-remaining-tokens": "180000000",
+            "x-ratelimit-reset-requests": "2ms",
+            "x-ratelimit-reset-tokens": "0s"
+          },
+          "model": "gpt-6-luna",
+          "usage": {
+            "input_tokens": 466,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 149,
+            "output_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "total_tokens": 615
+          },
+          "ok": true,
+          "ms": 1154
+        },
+        {
+          "http": 200,
+          "limits": {
+            "x-ratelimit-limit-requests": "30000",
+            "x-ratelimit-limit-tokens": "180000000",
+            "x-ratelimit-remaining-requests": "29992",
+            "x-ratelimit-remaining-tokens": "180000000",
+            "x-ratelimit-reset-requests": "14ms",
+            "x-ratelimit-reset-tokens": "0s"
+          },
+          "model": "gpt-6-luna",
+          "usage": {
+            "input_tokens": 466,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 149,
+            "output_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "total_tokens": 615
+          },
+          "ok": true,
+          "ms": 1228
+        },
+        {
+          "http": 200,
+          "limits": {
+            "x-ratelimit-limit-requests": "30000",
+            "x-ratelimit-limit-tokens": "180000000",
+            "x-ratelimit-remaining-requests": "29979",
+            "x-ratelimit-remaining-tokens": "180000000",
+            "x-ratelimit-reset-requests": "41ms",
+            "x-ratelimit-reset-tokens": "0s"
+          },
+          "model": "gpt-6-luna",
+          "usage": {
+            "input_tokens": 466,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 149,
+            "output_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "total_tokens": 615
+          },
+          "ok": true,
+          "ms": 1414
+        },
+        {
+          "http": 200,
+          "limits": {
+            "x-ratelimit-limit-requests": "30000",
+            "x-ratelimit-limit-tokens": "180000000",
+            "x-ratelimit-remaining-requests": "29984",
+            "x-ratelimit-remaining-tokens": "180000000",
+            "x-ratelimit-reset-requests": "31ms",
+            "x-ratelimit-reset-tokens": "0s"
+          },
+          "model": "gpt-6-luna",
+          "usage": {
+            "input_tokens": 466,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 149,
+            "output_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "total_tokens": 615
+          },
+          "ok": true,
+          "ms": 1277
+        },
+        {
+          "http": 200,
+          "limits": {
+            "x-ratelimit-limit-requests": "30000",
+            "x-ratelimit-limit-tokens": "180000000",
+            "x-ratelimit-remaining-requests": "29998",
+            "x-ratelimit-remaining-tokens": "180000000",
+            "x-ratelimit-reset-requests": "3ms",
+            "x-ratelimit-reset-tokens": "0s"
+          },
+          "model": "gpt-6-luna",
+          "usage": {
+            "input_tokens": 466,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 213,
+            "output_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "total_tokens": 679
+          },
+          "ok": true,
+          "ms": 1416
+        },
+        {
+          "http": 200,
+          "limits": {
+            "x-ratelimit-limit-requests": "30000",
+            "x-ratelimit-limit-tokens": "180000000",
+            "x-ratelimit-remaining-requests": "29978",
+            "x-ratelimit-remaining-tokens": "180000000",
+            "x-ratelimit-reset-requests": "43ms",
+            "x-ratelimit-reset-tokens": "0s"
+          },
+          "model": "gpt-6-luna",
+          "usage": {
+            "input_tokens": 466,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 149,
+            "output_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "total_tokens": 615
+          },
+          "ok": true,
+          "ms": 1387
+        },
+        {
+          "http": 200,
+          "limits": {
+            "x-ratelimit-limit-requests": "30000",
+            "x-ratelimit-limit-tokens": "180000000",
+            "x-ratelimit-remaining-requests": "29998",
+            "x-ratelimit-remaining-tokens": "180000000",
+            "x-ratelimit-reset-requests": "3ms",
+            "x-ratelimit-reset-tokens": "0s"
+          },
+          "model": "gpt-6-luna",
+          "usage": {
+            "input_tokens": 466,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 213,
+            "output_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "total_tokens": 679
+          },
+          "ok": true,
+          "ms": 1452
+        },
+        {
+          "http": 200,
+          "limits": {
+            "x-ratelimit-limit-requests": "30000",
+            "x-ratelimit-limit-tokens": "180000000",
+            "x-ratelimit-remaining-requests": "29978",
+            "x-ratelimit-remaining-tokens": "180000000",
+            "x-ratelimit-reset-requests": "42ms",
+            "x-ratelimit-reset-tokens": "0s"
+          },
+          "model": "gpt-6-luna",
+          "usage": {
+            "input_tokens": 466,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 149,
+            "output_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "total_tokens": 615
+          },
+          "ok": true,
+          "ms": 1209
+        },
+        {
+          "http": 200,
+          "limits": {
+            "x-ratelimit-limit-requests": "30000",
+            "x-ratelimit-limit-tokens": "180000000",
+            "x-ratelimit-remaining-requests": "29993",
+            "x-ratelimit-remaining-tokens": "180000000",
+            "x-ratelimit-reset-requests": "13ms",
+            "x-ratelimit-reset-tokens": "0s"
+          },
+          "model": "gpt-6-luna",
+          "usage": {
+            "input_tokens": 466,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 205,
+            "output_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "total_tokens": 671
+          },
+          "ok": true,
+          "ms": 1487
+        },
+        {
+          "http": 200,
+          "limits": {
+            "x-ratelimit-limit-requests": "30000",
+            "x-ratelimit-limit-tokens": "180000000",
+            "x-ratelimit-remaining-requests": "29987",
+            "x-ratelimit-remaining-tokens": "179997534",
+            "x-ratelimit-reset-requests": "24ms",
+            "x-ratelimit-reset-tokens": "0s"
+          },
+          "model": "gpt-6-luna",
+          "usage": {
+            "input_tokens": 466,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 149,
+            "output_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "total_tokens": 615
+          },
+          "ok": true,
+          "ms": 1286
+        },
+        {
+          "http": 200,
+          "limits": {
+            "x-ratelimit-limit-requests": "30000",
+            "x-ratelimit-limit-tokens": "180000000",
+            "x-ratelimit-remaining-requests": "29977",
+            "x-ratelimit-remaining-tokens": "179999319",
+            "x-ratelimit-reset-requests": "44ms",
+            "x-ratelimit-reset-tokens": "0s"
+          },
+          "model": "gpt-6-luna",
+          "usage": {
+            "input_tokens": 466,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 149,
+            "output_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "total_tokens": 615
+          },
+          "ok": true,
+          "ms": 1225
+        },
+        {
+          "http": 200,
+          "limits": {
+            "x-ratelimit-limit-requests": "30000",
+            "x-ratelimit-limit-tokens": "180000000",
+            "x-ratelimit-remaining-requests": "29983",
+            "x-ratelimit-remaining-tokens": "180000000",
+            "x-ratelimit-reset-requests": "33ms",
+            "x-ratelimit-reset-tokens": "0s"
+          },
+          "model": "gpt-6-luna",
+          "usage": {
+            "input_tokens": 466,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 149,
+            "output_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "total_tokens": 615
+          },
+          "ok": true,
+          "ms": 1269
+        },
+        {
+          "http": 200,
+          "limits": {
+            "x-ratelimit-limit-requests": "30000",
+            "x-ratelimit-limit-tokens": "180000000",
+            "x-ratelimit-remaining-requests": "29974",
+            "x-ratelimit-remaining-tokens": "180000000",
+            "x-ratelimit-reset-requests": "50ms",
+            "x-ratelimit-reset-tokens": "0s"
+          },
+          "model": "gpt-6-luna",
+          "usage": {
+            "input_tokens": 466,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 149,
+            "output_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "total_tokens": 615
+          },
+          "ok": true,
+          "ms": 1352
+        },
+        {
+          "http": 200,
+          "limits": {
+            "x-ratelimit-limit-requests": "30000",
+            "x-ratelimit-limit-tokens": "180000000",
+            "x-ratelimit-remaining-requests": "29988",
+            "x-ratelimit-remaining-tokens": "180000000",
+            "x-ratelimit-reset-requests": "23ms",
+            "x-ratelimit-reset-tokens": "0s"
+          },
+          "model": "gpt-6-luna",
+          "usage": {
+            "input_tokens": 466,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 213,
+            "output_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "total_tokens": 679
+          },
+          "ok": true,
+          "ms": 1420
+        },
+        {
+          "http": 200,
+          "limits": {
+            "x-ratelimit-limit-requests": "30000",
+            "x-ratelimit-limit-tokens": "180000000",
+            "x-ratelimit-remaining-requests": "29998",
+            "x-ratelimit-remaining-tokens": "180000000",
+            "x-ratelimit-reset-requests": "3ms",
+            "x-ratelimit-reset-tokens": "0s"
+          },
+          "model": "gpt-6-luna",
+          "usage": {
+            "input_tokens": 466,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 149,
+            "output_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "total_tokens": 615
+          },
+          "ok": true,
+          "ms": 1301
+        },
+        {
+          "http": 200,
+          "limits": {
+            "x-ratelimit-limit-requests": "30000",
+            "x-ratelimit-limit-tokens": "180000000",
+            "x-ratelimit-remaining-requests": "29985",
+            "x-ratelimit-remaining-tokens": "180000000",
+            "x-ratelimit-reset-requests": "29ms",
+            "x-ratelimit-reset-tokens": "0s"
+          },
+          "model": "gpt-6-luna",
+          "usage": {
+            "input_tokens": 466,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 149,
+            "output_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "total_tokens": 615
+          },
+          "ok": true,
+          "ms": 1286
+        },
+        {
+          "http": 200,
+          "limits": {
+            "x-ratelimit-limit-requests": "30000",
+            "x-ratelimit-limit-tokens": "180000000",
+            "x-ratelimit-remaining-requests": "29986",
+            "x-ratelimit-remaining-tokens": "180000000",
+            "x-ratelimit-reset-requests": "27ms",
+            "x-ratelimit-reset-tokens": "0s"
+          },
+          "model": "gpt-6-luna",
+          "usage": {
+            "input_tokens": 466,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 149,
+            "output_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "total_tokens": 615
+          },
+          "ok": true,
+          "ms": 1213
+        },
+        {
+          "http": 200,
+          "limits": {
+            "x-ratelimit-limit-requests": "30000",
+            "x-ratelimit-limit-tokens": "180000000",
+            "x-ratelimit-remaining-requests": "29980",
+            "x-ratelimit-remaining-tokens": "179988705",
+            "x-ratelimit-reset-requests": "39ms",
+            "x-ratelimit-reset-tokens": "3ms"
+          },
+          "model": "gpt-6-luna",
+          "usage": {
+            "input_tokens": 466,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 149,
+            "output_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "total_tokens": 615
+          },
+          "ok": true,
+          "ms": 1349
+        },
+        {
+          "http": 200,
+          "limits": {
+            "x-ratelimit-limit-requests": "30000",
+            "x-ratelimit-limit-tokens": "180000000",
+            "x-ratelimit-remaining-requests": "29993",
+            "x-ratelimit-remaining-tokens": "180000000",
+            "x-ratelimit-reset-requests": "13ms",
+            "x-ratelimit-reset-tokens": "0s"
+          },
+          "model": "gpt-6-luna",
+          "usage": {
+            "input_tokens": 466,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 149,
+            "output_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "total_tokens": 615
+          },
+          "ok": true,
+          "ms": 1265
+        },
+        {
+          "http": 200,
+          "limits": {
+            "x-ratelimit-limit-requests": "30000",
+            "x-ratelimit-limit-tokens": "180000000",
+            "x-ratelimit-remaining-requests": "29986",
+            "x-ratelimit-remaining-tokens": "180000000",
+            "x-ratelimit-reset-requests": "26ms",
+            "x-ratelimit-reset-tokens": "0s"
+          },
+          "model": "gpt-6-luna",
+          "usage": {
+            "input_tokens": 466,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 149,
+            "output_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "total_tokens": 615
+          },
+          "ok": true,
+          "ms": 1150
+        },
+        {
+          "http": 200,
+          "limits": {
+            "x-ratelimit-limit-requests": "30000",
+            "x-ratelimit-limit-tokens": "180000000",
+            "x-ratelimit-remaining-requests": "29992",
+            "x-ratelimit-remaining-tokens": "179996583",
+            "x-ratelimit-reset-requests": "14ms",
+            "x-ratelimit-reset-tokens": "1ms"
+          },
+          "model": "gpt-6-luna",
+          "usage": {
+            "input_tokens": 466,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 149,
+            "output_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "total_tokens": 615
+          },
+          "ok": true,
+          "ms": 1274
+        },
+        {
+          "http": 200,
+          "limits": {
+            "x-ratelimit-limit-requests": "30000",
+            "x-ratelimit-limit-tokens": "180000000",
+            "x-ratelimit-remaining-requests": "29982",
+            "x-ratelimit-remaining-tokens": "180000000",
+            "x-ratelimit-reset-requests": "35ms",
+            "x-ratelimit-reset-tokens": "0s"
+          },
+          "model": "gpt-6-luna",
+          "usage": {
+            "input_tokens": 466,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 149,
+            "output_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "total_tokens": 615
+          },
+          "ok": true,
+          "ms": 1263
+        },
+        {
+          "http": 200,
+          "limits": {
+            "x-ratelimit-limit-requests": "30000",
+            "x-ratelimit-limit-tokens": "180000000",
+            "x-ratelimit-remaining-requests": "29993",
+            "x-ratelimit-remaining-tokens": "180000000",
+            "x-ratelimit-reset-requests": "12ms",
+            "x-ratelimit-reset-tokens": "0s"
+          },
+          "model": "gpt-6-luna",
+          "usage": {
+            "input_tokens": 466,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 149,
+            "output_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "total_tokens": 615
+          },
+          "ok": true,
+          "ms": 1291
+        },
+        {
+          "http": 200,
+          "limits": {
+            "x-ratelimit-limit-requests": "30000",
+            "x-ratelimit-limit-tokens": "180000000",
+            "x-ratelimit-remaining-requests": "29981",
+            "x-ratelimit-remaining-tokens": "180000000",
+            "x-ratelimit-reset-requests": "36ms",
+            "x-ratelimit-reset-tokens": "0s"
+          },
+          "model": "gpt-6-luna",
+          "usage": {
+            "input_tokens": 466,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 149,
+            "output_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "total_tokens": 615
+          },
+          "ok": true,
+          "ms": 1219
+        },
+        {
+          "http": 200,
+          "limits": {
+            "x-ratelimit-limit-requests": "30000",
+            "x-ratelimit-limit-tokens": "180000000",
+            "x-ratelimit-remaining-requests": "29980",
+            "x-ratelimit-remaining-tokens": "180000000",
+            "x-ratelimit-reset-requests": "38ms",
+            "x-ratelimit-reset-tokens": "0s"
+          },
+          "model": "gpt-6-luna",
+          "usage": {
+            "input_tokens": 466,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 149,
+            "output_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "total_tokens": 615
+          },
+          "ok": true,
+          "ms": 1275
+        },
+        {
+          "http": 200,
+          "limits": {
+            "x-ratelimit-limit-requests": "30000",
+            "x-ratelimit-limit-tokens": "180000000",
+            "x-ratelimit-remaining-requests": "29999",
+            "x-ratelimit-remaining-tokens": "180000000",
+            "x-ratelimit-reset-requests": "2ms",
+            "x-ratelimit-reset-tokens": "0s"
+          },
+          "model": "gpt-6-luna",
+          "usage": {
+            "input_tokens": 466,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 149,
+            "output_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "total_tokens": 615
+          },
+          "ok": true,
+          "ms": 1434
+        },
+        {
+          "http": 200,
+          "limits": {
+            "x-ratelimit-limit-requests": "30000",
+            "x-ratelimit-limit-tokens": "180000000",
+            "x-ratelimit-remaining-requests": "29999",
+            "x-ratelimit-remaining-tokens": "180000000",
+            "x-ratelimit-reset-requests": "2ms",
+            "x-ratelimit-reset-tokens": "0s"
+          },
+          "model": "gpt-6-luna",
+          "usage": {
+            "input_tokens": 466,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 149,
+            "output_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "total_tokens": 615
+          },
+          "ok": true,
+          "ms": 1351
+        },
+        {
+          "http": 200,
+          "limits": {
+            "x-ratelimit-limit-requests": "30000",
+            "x-ratelimit-limit-tokens": "180000000",
+            "x-ratelimit-remaining-requests": "29997",
+            "x-ratelimit-remaining-tokens": "180000000",
+            "x-ratelimit-reset-requests": "4ms",
+            "x-ratelimit-reset-tokens": "0s"
+          },
+          "model": "gpt-6-luna",
+          "usage": {
+            "input_tokens": 466,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 149,
+            "output_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "total_tokens": 615
+          },
+          "ok": true,
+          "ms": 1296
+        },
+        {
+          "http": 200,
+          "limits": {
+            "x-ratelimit-limit-requests": "30000",
+            "x-ratelimit-limit-tokens": "180000000",
+            "x-ratelimit-remaining-requests": "29981",
+            "x-ratelimit-remaining-tokens": "180000000",
+            "x-ratelimit-reset-requests": "36ms",
+            "x-ratelimit-reset-tokens": "0s"
+          },
+          "model": "gpt-6-luna",
+          "usage": {
+            "input_tokens": 466,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 149,
+            "output_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "total_tokens": 615
+          },
+          "ok": true,
+          "ms": 1210
+        },
+        {
+          "http": 200,
+          "limits": {
+            "x-ratelimit-limit-requests": "30000",
+            "x-ratelimit-limit-tokens": "180000000",
+            "x-ratelimit-remaining-requests": "29983",
+            "x-ratelimit-remaining-tokens": "179989554",
+            "x-ratelimit-reset-requests": "33ms",
+            "x-ratelimit-reset-tokens": "3ms"
+          },
+          "model": "gpt-6-luna",
+          "usage": {
+            "input_tokens": 466,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 149,
+            "output_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "total_tokens": 615
+          },
+          "ok": true,
+          "ms": 1296
+        },
+        {
+          "http": 200,
+          "limits": {
+            "x-ratelimit-limit-requests": "30000",
+            "x-ratelimit-limit-tokens": "180000000",
+            "x-ratelimit-remaining-requests": "29980",
+            "x-ratelimit-remaining-tokens": "180000000",
+            "x-ratelimit-reset-requests": "38ms",
+            "x-ratelimit-reset-tokens": "0s"
+          },
+          "model": "gpt-6-luna",
+          "usage": {
+            "input_tokens": 466,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 149,
+            "output_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "total_tokens": 615
+          },
+          "ok": true,
+          "ms": 1386
+        },
+        {
+          "http": 200,
+          "limits": {
+            "x-ratelimit-limit-requests": "30000",
+            "x-ratelimit-limit-tokens": "180000000",
+            "x-ratelimit-remaining-requests": "29982",
+            "x-ratelimit-remaining-tokens": "180000000",
+            "x-ratelimit-reset-requests": "35ms",
+            "x-ratelimit-reset-tokens": "0s"
+          },
+          "model": "gpt-6-luna",
+          "usage": {
+            "input_tokens": 466,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 149,
+            "output_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "total_tokens": 615
+          },
+          "ok": true,
+          "ms": 1379
+        },
+        {
+          "http": 200,
+          "limits": {
+            "x-ratelimit-limit-requests": "30000",
+            "x-ratelimit-limit-tokens": "180000000",
+            "x-ratelimit-remaining-requests": "29981",
+            "x-ratelimit-remaining-tokens": "179990466",
+            "x-ratelimit-reset-requests": "36ms",
+            "x-ratelimit-reset-tokens": "3ms"
+          },
+          "model": "gpt-6-luna",
+          "usage": {
+            "input_tokens": 466,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 149,
+            "output_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "total_tokens": 615
+          },
+          "ok": true,
+          "ms": 1254
+        },
+        {
+          "http": 200,
+          "limits": {
+            "x-ratelimit-limit-requests": "30000",
+            "x-ratelimit-limit-tokens": "180000000",
+            "x-ratelimit-remaining-requests": "29987",
+            "x-ratelimit-remaining-tokens": "180000000",
+            "x-ratelimit-reset-requests": "25ms",
+            "x-ratelimit-reset-tokens": "0s"
+          },
+          "model": "gpt-6-luna",
+          "usage": {
+            "input_tokens": 466,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 205,
+            "output_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "total_tokens": 671
+          },
+          "ok": true,
+          "ms": 1634
+        },
+        {
+          "http": 200,
+          "limits": {
+            "x-ratelimit-limit-requests": "30000",
+            "x-ratelimit-limit-tokens": "180000000",
+            "x-ratelimit-remaining-requests": "29979",
+            "x-ratelimit-remaining-tokens": "179996067",
+            "x-ratelimit-reset-requests": "41ms",
+            "x-ratelimit-reset-tokens": "1ms"
+          },
+          "model": "gpt-6-luna",
+          "usage": {
+            "input_tokens": 466,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 149,
+            "output_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "total_tokens": 615
+          },
+          "ok": true,
+          "ms": 1213
+        },
+        {
+          "http": 200,
+          "limits": {
+            "x-ratelimit-limit-requests": "30000",
+            "x-ratelimit-limit-tokens": "180000000",
+            "x-ratelimit-remaining-requests": "29995",
+            "x-ratelimit-remaining-tokens": "180000000",
+            "x-ratelimit-reset-requests": "9ms",
+            "x-ratelimit-reset-tokens": "0s"
+          },
+          "model": "gpt-6-luna",
+          "usage": {
+            "input_tokens": 466,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 149,
+            "output_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "total_tokens": 615
+          },
+          "ok": true,
+          "ms": 1330
+        },
+        {
+          "http": 200,
+          "limits": {
+            "x-ratelimit-limit-requests": "30000",
+            "x-ratelimit-limit-tokens": "180000000",
+            "x-ratelimit-remaining-requests": "29996",
+            "x-ratelimit-remaining-tokens": "180000000",
+            "x-ratelimit-reset-requests": "6ms",
+            "x-ratelimit-reset-tokens": "0s"
+          },
+          "model": "gpt-6-luna",
+          "usage": {
+            "input_tokens": 466,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 149,
+            "output_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "total_tokens": 615
+          },
+          "ok": true,
+          "ms": 1204
+        },
+        {
+          "http": 200,
+          "limits": {
+            "x-ratelimit-limit-requests": "30000",
+            "x-ratelimit-limit-tokens": "180000000",
+            "x-ratelimit-remaining-requests": "29982",
+            "x-ratelimit-remaining-tokens": "180000000",
+            "x-ratelimit-reset-requests": "35ms",
+            "x-ratelimit-reset-tokens": "0s"
+          },
+          "model": "gpt-6-luna",
+          "usage": {
+            "input_tokens": 466,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 213,
+            "output_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "total_tokens": 679
+          },
+          "ok": true,
+          "ms": 1481
+        },
+        {
+          "http": 200,
+          "limits": {
+            "x-ratelimit-limit-requests": "30000",
+            "x-ratelimit-limit-tokens": "180000000",
+            "x-ratelimit-remaining-requests": "29981",
+            "x-ratelimit-remaining-tokens": "180000000",
+            "x-ratelimit-reset-requests": "36ms",
+            "x-ratelimit-reset-tokens": "0s"
+          },
+          "model": "gpt-6-luna",
+          "usage": {
+            "input_tokens": 466,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 213,
+            "output_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "total_tokens": 679
+          },
+          "ok": true,
+          "ms": 1457
+        },
+        {
+          "http": 200,
+          "limits": {
+            "x-ratelimit-limit-requests": "30000",
+            "x-ratelimit-limit-tokens": "180000000",
+            "x-ratelimit-remaining-requests": "29981",
+            "x-ratelimit-remaining-tokens": "180000000",
+            "x-ratelimit-reset-requests": "36ms",
+            "x-ratelimit-reset-tokens": "0s"
+          },
+          "model": "gpt-6-luna",
+          "usage": {
+            "input_tokens": 466,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 213,
+            "output_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "total_tokens": 679
+          },
+          "ok": true,
+          "ms": 1516
+        },
+        {
+          "http": 200,
+          "limits": {
+            "x-ratelimit-limit-requests": "30000",
+            "x-ratelimit-limit-tokens": "180000000",
+            "x-ratelimit-remaining-requests": "29998",
+            "x-ratelimit-remaining-tokens": "180000000",
+            "x-ratelimit-reset-requests": "3ms",
+            "x-ratelimit-reset-tokens": "0s"
+          },
+          "model": "gpt-6-luna",
+          "usage": {
+            "input_tokens": 466,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 149,
+            "output_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "total_tokens": 615
+          },
+          "ok": true,
+          "ms": 1845
+        },
+        {
+          "http": 200,
+          "limits": {
+            "x-ratelimit-limit-requests": "30000",
+            "x-ratelimit-limit-tokens": "180000000",
+            "x-ratelimit-remaining-requests": "29978",
+            "x-ratelimit-remaining-tokens": "180000000",
+            "x-ratelimit-reset-requests": "42ms",
+            "x-ratelimit-reset-tokens": "0s"
+          },
+          "model": "gpt-6-luna",
+          "usage": {
+            "input_tokens": 466,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 149,
+            "output_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "total_tokens": 615
+          },
+          "ok": true,
+          "ms": 1359
+        }
+      ]
+    }
+  ]
+}
